@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
 import { useLanguage } from "../i18n/LanguageContext";
 
-const COUNTER_URL = "https://abacus.jasoncameron.dev/hit/mishabar-portfolio/views";
+/** Views already counted before this Abacus key existed. */
+const VIEW_BASE = 638;
+const COUNTER_URL = "https://abacus.jasoncameron.dev/hit/mishabar-portfolio/total";
 
 export function PageViews() {
   const { locale, t } = useLanguage();
@@ -14,8 +16,8 @@ export function PageViews() {
         if (!response.ok) return;
 
         const data = (await response.json()) as { value?: number };
-        if (typeof data.value === "number") {
-          setViews(data.value);
+        if (typeof data.value === "number" && Number.isFinite(data.value)) {
+          setViews(Math.max(VIEW_BASE, VIEW_BASE + data.value));
         }
       } catch {
         // Counter is optional — fail silently.
