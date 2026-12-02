@@ -157,20 +157,6 @@ export const ANDROID_APPS: Project[] = [
       "./images/screenshots/converter/04.jpg",
     ],
   },
-  {
-    id: "dreams",
-    title: "DreamScape",
-    platform: "android",
-    link: "https://www.rustore.ru/catalog/app/com.mishabar.dreams",
-    iconUrl: "./icons/apps/dreams.png",
-    imageAspect: "landscape",
-    images: [
-      "./images/screenshots/dreams/01.png",
-      "./images/screenshots/dreams/02.png",
-      "./images/screenshots/dreams/03.png",
-      "./images/screenshots/dreams/04.png",
-    ],
-  },
 ];
 
 export const WINDOWS_PROGRAMS: Project[] = [
