@@ -1,26 +1,21 @@
 import { useEffect, useState } from "react";
 import { useLanguage } from "../i18n/LanguageContext";
 
-const SITE = "mishabar-portfolio";
-const PATH = "/";
-const API_BASE = "https://page-views-api.ratneshc.com/api/v1";
+const COUNTER_URL = "https://abacus.jasoncameron.dev/hit/mishabar-portfolio/views";
 
 export function PageViews() {
   const { locale, t } = useLanguage();
   const [views, setViews] = useState<number | null>(null);
 
   useEffect(() => {
-    const params = new URLSearchParams({ site: SITE, path: PATH });
-
     const load = async () => {
       try {
-        await fetch(`${API_BASE}/track?${params}`, { keepalive: true });
-        const response = await fetch(`${API_BASE}/views?${params}`);
+        const response = await fetch(COUNTER_URL, { keepalive: true });
         if (!response.ok) return;
 
-        const data = (await response.json()) as { views?: number };
-        if (typeof data.views === "number") {
-          setViews(data.views);
+        const data = (await response.json()) as { value?: number };
+        if (typeof data.value === "number") {
+          setViews(data.value);
         }
       } catch {
         // Counter is optional — fail silently.
