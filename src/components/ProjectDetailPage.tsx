@@ -1,6 +1,6 @@
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { Link, Navigate, useParams } from "react-router-dom";
-import { TELEGRAM_PROJECTS, type Project, type ProjectPlatform } from "../data";
+import { ANDROID_APPS, RUSTORE_ICON, TELEGRAM_PROJECTS, type Project, type ProjectPlatform } from "../data";
 import { useLanguage, useProjectDescription } from "../i18n/LanguageContext";
 import { LanguageToggle } from "./LanguageToggle";
 import { TelegramSocialLinks } from "./TelegramSection";
@@ -19,24 +19,27 @@ function assetUrl(src: string) {
 }
 
 function platformLabel(platform: ProjectPlatform, t: ReturnType<typeof useLanguage>["t"]) {
-  return platform === "bot" ? t.telegram.platforms.bot : t.telegram.platforms.channel;
+  if (platform === "bot") return t.telegram.platforms.bot;
+  if (platform === "android") return t.apps.platform;
+  return t.telegram.platforms.channel;
 }
 
 function ProjectDetail({ project }: { project: Project }) {
   const { t } = useLanguage();
   const description = useProjectDescription(project.id);
+  const isApp = project.platform === "android";
   const iconSrc = assetUrl(project.iconUrl ?? project.images[0]);
-  const screenshots = project.images.slice(project.iconUrl ? 0 : 1).map(assetUrl);
+  const screenshots = (isApp ? project.images : project.images.slice(project.iconUrl ? 0 : 1)).map(assetUrl);
 
   return (
     <div className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-12 md:pt-20 md:pb-16">
       <div className="flex items-center justify-between gap-3 mb-8 sm:mb-10">
         <Link
-          to="/#telegram"
+          to={isApp ? "/#apps" : "/#telegram"}
           className="inline-flex items-center gap-2 min-w-0 text-[10px] sm:text-xs uppercase tracking-widest text-white/50 hover:text-white transition-colors"
         >
           <ArrowLeft className="w-4 h-4 shrink-0" />
-          <span className="truncate">{t.telegram.title}</span>
+          <span className="truncate">{isApp ? t.apps.title : t.telegram.title}</span>
         </Link>
         <div className="flex items-center gap-3 shrink-0 md:hidden">
           <Link
@@ -51,7 +54,11 @@ function ProjectDetail({ project }: { project: Project }) {
 
       <article className="rounded-2xl glass-card p-5 sm:p-8 md:p-10">
         <div className="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-5 sm:gap-8">
-          <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden border-2 border-white/10 shadow-xl shrink-0">
+          <div
+            className={`w-28 h-28 sm:w-32 sm:h-32 overflow-hidden border-2 border-white/10 shadow-xl shrink-0 ${
+              isApp ? "rounded-2xl" : "rounded-full"
+            }`}
+          >
             <img src={iconSrc} alt={project.title} className="w-full h-full object-cover" />
           </div>
 
@@ -68,10 +75,16 @@ function ProjectDetail({ project }: { project: Project }) {
               href={project.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-2 px-4 py-2.5 rounded-full glass-pill text-[10px] sm:text-xs uppercase tracking-widest text-white/80 hover:text-sky-400 hover:border-sky-400/70 transition-colors"
+              className={`mt-6 inline-flex items-center gap-2 px-4 py-2.5 rounded-full glass-pill text-[10px] sm:text-xs uppercase tracking-widest text-white/80 transition-colors ${
+                isApp ? "hover:text-orange-400 hover:border-orange-400/70" : "hover:text-sky-400 hover:border-sky-400/70"
+              }`}
             >
-              <TelegramIcon className="w-4 h-4 shrink-0" />
-              {t.telegram.open}
+              {isApp ? (
+                <img src={assetUrl(RUSTORE_ICON)} alt="" className="w-4 h-4 shrink-0 object-contain rounded-[5px]" />
+              ) : (
+                <TelegramIcon className="w-4 h-4 shrink-0" />
+              )}
+              {isApp ? t.apps.openRustore : t.telegram.open}
               <ArrowUpRight className="w-4 h-4 shrink-0" />
             </a>
 
@@ -92,7 +105,9 @@ function ProjectDetail({ project }: { project: Project }) {
                 src={src}
                 alt=""
                 loading="lazy"
-                className="w-full rounded-xl border border-white/10 object-cover"
+                className={`w-full rounded-xl border border-white/10 ${
+                  isApp ? "max-h-[560px] object-contain object-top bg-black/30" : "object-cover"
+                }`}
               />
             ))}
           </div>
@@ -104,7 +119,7 @@ function ProjectDetail({ project }: { project: Project }) {
 
 export function ProjectDetailPage() {
   const { projectId } = useParams();
-  const project = TELEGRAM_PROJECTS.find((item) => item.id === projectId);
+  const project = [...TELEGRAM_PROJECTS, ...ANDROID_APPS].find((item) => item.id === projectId);
 
   if (!project) {
     return <Navigate to="/" replace />;

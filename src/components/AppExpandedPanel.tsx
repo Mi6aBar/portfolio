@@ -1,5 +1,6 @@
-import { ArrowUpRight, ChevronDown } from "lucide-react";
-import { Project, RUSTORE_ICON } from "../data";
+import { ArrowUpRight, ChevronDown, ChevronRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Project, RUSTORE_ICON, projectPath } from "../data";
 import { useLanguage, useProjectDescription } from "../i18n/LanguageContext";
 import { ImageMarquee } from "./ImageMarquee";
 
@@ -33,23 +34,41 @@ export function AppExpandedPanel({
   const linkHover = linkHoverColors[index % linkHoverColors.length];
   const iconSrc = project.iconUrl ?? project.images[0];
   const actionLabel = linkLabel ?? t.apps.openRustore;
+  const detailPath = project.platform === "android" ? projectPath(project.id) : null;
 
   return (
     <div className="rounded-2xl glass-card glass-card-hover p-4 sm:p-6 w-full">
       <div className="flex flex-col lg:flex-row lg:items-start gap-4 lg:gap-6">
         <div className="flex gap-4 items-start shrink-0 lg:w-[240px] lg:flex-col lg:gap-3">
-          <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border-2 border-white/10 shrink-0">
-            <img
-              src={iconSrc}
-              alt={project.title}
-              loading="lazy"
-              className="w-full h-full object-cover"
-            />
-          </div>
+          {detailPath ? (
+            <Link to={detailPath} className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border-2 border-white/10 shrink-0">
+              <img
+                src={iconSrc}
+                alt={project.title}
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
+            </Link>
+          ) : (
+            <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border-2 border-white/10 shrink-0">
+              <img
+                src={iconSrc}
+                alt={project.title}
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
+            </div>
+          )}
           <div className="min-w-0 flex-1">
-            <h3 className="text-lg sm:text-xl tracking-tighter mb-2 text-white">
-              {project.title.toUpperCase()}
-            </h3>
+            {detailPath ? (
+              <Link to={detailPath} className="inline-block text-lg sm:text-xl tracking-tighter mb-2 text-white hover:text-orange-400 transition-colors">
+                {project.title.toUpperCase()}
+              </Link>
+            ) : (
+              <h3 className="text-lg sm:text-xl tracking-tighter mb-2 text-white">
+                {project.title.toUpperCase()}
+              </h3>
+            )}
             <p className="text-xs sm:text-sm text-white/65 leading-snug mb-4">{description}</p>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
               <a
@@ -66,6 +85,15 @@ export function AppExpandedPanel({
                 <span>{actionLabel}</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
+              {detailPath && (
+                <Link
+                  to={detailPath}
+                  className="inline-flex items-center gap-1 text-[10px] sm:text-[11px] uppercase tracking-widest text-white/70 hover:text-orange-400 transition-colors border-b border-white/20 pb-0.5 hover:border-current"
+                >
+                  {t.apps.details}
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </Link>
+              )}
               {onCollapse && (
                 <button
                   type="button"

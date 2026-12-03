@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
-import { ArrowUpRight } from "lucide-react";
-import { ANDROID_APPS, Project, RUSTORE_ICON } from "../data";
+import { ArrowUpRight, ChevronRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ANDROID_APPS, Project, RUSTORE_ICON, projectPath } from "../data";
 import { useLanguage, useProjectDescription } from "../i18n/LanguageContext";
 import { AppExpandedPanel } from "./AppExpandedPanel";
 import { MobileSectionSpoiler } from "./MobileSectionSpoiler";
@@ -31,22 +32,29 @@ function AppCard({ project, index }: { project: Project; index: number }) {
       }}
       className="flex flex-col items-center text-center p-4 sm:p-6 rounded-2xl glass-card glass-card-hover w-full h-full"
     >
-      <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border-2 border-white/10 shadow-xl mb-4 shrink-0">
-        <img
-          src={iconSrc}
-          alt={project.title}
-          loading="lazy"
-          className="w-full h-full object-cover"
-        />
-      </div>
+      <Link to={projectPath(project.id)} className="flex flex-col items-center text-center w-full flex-1 min-h-0">
+        <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border-2 border-white/10 shadow-xl mb-4 shrink-0">
+          <img
+            src={iconSrc}
+            alt={project.title}
+            loading="lazy"
+            className="w-full h-full object-cover"
+          />
+        </div>
 
-      <h3 className="text-lg sm:text-xl tracking-tighter mb-2 text-white">
-        {project.title.toUpperCase()}
-      </h3>
+        <h3 className="text-lg sm:text-xl tracking-tighter mb-2 text-white">
+          {project.title.toUpperCase()}
+        </h3>
 
-      <p className="text-xs sm:text-sm text-white/55 leading-relaxed mb-4 flex-1">
-        {description}
-      </p>
+        <p className="text-xs sm:text-sm text-white/55 leading-relaxed mb-4 flex-1">
+          {description}
+        </p>
+
+        <span className="inline-flex items-center gap-1.5 mb-4 text-[10px] sm:text-xs uppercase tracking-widest text-white/70 border-b border-white/20 pb-1">
+          {t.apps.details}
+          <ChevronRight className="w-3.5 h-3.5 shrink-0" />
+        </span>
+      </Link>
 
       <a
         href={project.link}

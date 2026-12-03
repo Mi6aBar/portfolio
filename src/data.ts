@@ -32,8 +32,12 @@ export const SEA_APKS_CHAT_LINK = "https://t.me/sea_apks_chat";
 export const RUSTORE_ICON = "./icons/rustore-icon.svg";
 export const GITHUB_ICON = "./icons/github-icon.svg";
 
-export function telegramProjectPath(id: string) {
+export function projectPath(id: string) {
   return `/p/${id}`;
+}
+
+export function telegramProjectPath(id: string) {
+  return projectPath(id);
 }
 
 export const TELEGRAM_PROJECTS: Project[] = [
