@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { motion } from "motion/react";
 import { ChevronDown } from "lucide-react";
+import { useLocation } from "react-router-dom";
 
 type MobileSectionSpoilerProps = {
   title: string;
@@ -22,19 +23,14 @@ export function MobileSectionSpoiler({
   titleClassName = "mb-5 sm:mb-6",
   contentClassName = "",
 }: MobileSectionSpoilerProps) {
+  const location = useLocation();
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const syncFromHash = () => {
-      if (window.location.hash === `#${sectionId}`) {
-        setOpen(true);
-      }
-    };
-
-    syncFromHash();
-    window.addEventListener("hashchange", syncFromHash);
-    return () => window.removeEventListener("hashchange", syncFromHash);
-  }, [sectionId]);
+    if (location.hash === `#${sectionId}`) {
+      setOpen(true);
+    }
+  }, [location.hash, location.key, sectionId]);
 
   return (
     <>

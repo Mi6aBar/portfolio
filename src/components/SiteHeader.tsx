@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Instagram, Mail } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
 import { EMAIL_LINK, INSTAGRAM_LINK, TELEGRAM_LINK } from "../data";
 import { useLanguage } from "../i18n/LanguageContext";
 import { LanguageToggle } from "./LanguageToggle";
@@ -20,20 +21,33 @@ const contactBaseClass =
 
 export function SiteHeader() {
   const { t } = useLanguage();
-  const [visible, setVisible] = useState(false);
+  const location = useLocation();
+  const isHome = location.pathname === "/";
+  const [pastHero, setPastHero] = useState(false);
 
   useEffect(() => {
+    if (!isHome) return;
+
     const hero = document.getElementById("hero");
     if (!hero) return;
 
+    const sync = () => {
+      const rect = hero.getBoundingClientRect();
+      setPastHero(rect.bottom <= 0);
+    };
+
+    sync();
+
     const observer = new IntersectionObserver(
-      ([entry]) => setVisible(!entry.isIntersecting),
+      ([entry]) => setPastHero(!entry.isIntersecting),
       { threshold: 0 },
     );
 
     observer.observe(hero);
     return () => observer.disconnect();
-  }, []);
+  }, [isHome]);
+
+  const visible = !isHome || pastHero;
 
   return (
     <header
@@ -44,26 +58,26 @@ export function SiteHeader() {
     >
       <div className="max-w-7xl mx-auto px-3 sm:px-6">
         <div className="h-11 flex items-center justify-between gap-2 sm:gap-4">
-          <a
-            href="#top"
+          <Link
+            to="/#top"
             className="text-[11px] sm:text-xs uppercase tracking-[0.25em] text-white/80 hover:text-orange-400 transition-colors shrink-0"
           >
             {t.header.home}
-          </a>
+          </Link>
 
           <nav className="flex items-center gap-3 lg:gap-4 min-w-0" aria-label="Sections">
-            <a href="#telegram" className={navClass}>
+            <Link to="/#telegram" className={navClass}>
               {t.header.nav.telegram}
-            </a>
-            <a href="#apps" className={navClass}>
+            </Link>
+            <Link to="/#apps" className={navClass}>
               {t.header.nav.apps}
-            </a>
-            <a href="#programs" className={navClass}>
+            </Link>
+            <Link to="/#programs" className={navClass}>
               {t.header.nav.programs}
-            </a>
-            <a href="#music" className={navClass}>
+            </Link>
+            <Link to="/#music" className={navClass}>
               {t.header.nav.music}
-            </a>
+            </Link>
           </nav>
 
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">

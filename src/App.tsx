@@ -1,3 +1,4 @@
+import { Outlet, ScrollRestoration } from "react-router-dom";
 import { Hero } from "./components/Hero";
 import { AndroidAppsSection } from "./components/AndroidAppsSection";
 import { WindowsProgramsSection } from "./components/WindowsProgramsSection";
@@ -9,22 +10,31 @@ import { BackToTop } from "./components/BackToTop";
 import { PageViews } from "./components/PageViews";
 import { useLanguage } from "./i18n/LanguageContext";
 
-export default function App() {
+export function HomePage() {
+  return (
+    <>
+      <Hero />
+      <TelegramSection />
+      <AndroidAppsSection />
+      <WindowsProgramsSection />
+      <OtherSection />
+    </>
+  );
+}
+
+export function SiteLayout() {
   const { t } = useLanguage();
 
   return (
     <>
+      <ScrollRestoration />
       <ScrollProgress />
       <SiteHeader />
       <main
         id="top"
         className="min-h-screen bg-[#0F0F0F] text-white flex flex-col font-sans max-md:overflow-x-hidden md:overflow-x-visible scroll-smooth"
       >
-        <Hero />
-        <TelegramSection />
-        <AndroidAppsSection />
-        <WindowsProgramsSection />
-        <OtherSection />
+        <Outlet />
 
         <footer
           id="site-footer"
