@@ -36,10 +36,6 @@ export function projectPath(id: string) {
   return `/p/${id}`;
 }
 
-export function telegramProjectPath(id: string) {
-  return projectPath(id);
-}
-
 export const TELEGRAM_PROJECTS: Project[] = [
   {
     id: "sea_apks",

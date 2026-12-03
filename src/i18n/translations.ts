@@ -27,7 +27,6 @@ export const translations = {
     telegram: {
       title: "Каналы и боты",
       open: "Открыть",
-      details: "Подробнее",
       platforms: {
         channel: "Канал",
         bot: "Бот",
@@ -152,7 +151,6 @@ export const translations = {
     telegram: {
       title: "Channels & bots",
       open: "Open",
-      details: "Details",
       platforms: {
         channel: "Channel",
         bot: "Bot",
