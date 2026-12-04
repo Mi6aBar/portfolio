@@ -1,7 +1,8 @@
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { ANDROID_APPS, RUSTORE_ICON, type Project } from "../data";
-import { useLanguage, useProjectDescription } from "../i18n/LanguageContext";
+import { useLanguage, useProjectDetail } from "../i18n/LanguageContext";
+import { ImageMarquee } from "./ImageMarquee";
 import { LanguageToggle } from "./LanguageToggle";
 
 function assetUrl(src: string) {
@@ -11,7 +12,7 @@ function assetUrl(src: string) {
 
 function ProjectDetail({ project }: { project: Project }) {
   const { t } = useLanguage();
-  const description = useProjectDescription(project.id);
+  const detail = useProjectDetail(project.id);
   const iconSrc = assetUrl(project.iconUrl ?? project.images[0]);
   const screenshots = project.images.map(assetUrl);
 
@@ -45,7 +46,6 @@ function ProjectDetail({ project }: { project: Project }) {
           <div className="min-w-0 flex-1 flex flex-col items-center sm:items-start">
             <span className="text-[10px] uppercase tracking-widest text-white/40">{t.apps.platform}</span>
             <h1 className="text-3xl sm:text-4xl tracking-tighter mt-2 text-white">{project.title}</h1>
-            <p className="text-sm sm:text-base text-white/70 leading-relaxed mt-4 max-w-2xl">{description}</p>
 
             <a
               href={project.link}
@@ -60,17 +60,21 @@ function ProjectDetail({ project }: { project: Project }) {
           </div>
         </div>
 
+        {detail && (
+          <p className="text-sm sm:text-base text-white/70 leading-relaxed mt-6 sm:mt-8 whitespace-pre-wrap text-left">
+            {detail}
+          </p>
+        )}
+
         {screenshots.length > 0 && (
-          <div className="mt-8 sm:mt-10 grid grid-cols-1 sm:grid-cols-2 gap-3">
-            {screenshots.map((src) => (
-              <img
-                key={src}
-                src={src}
-                alt=""
-                loading="lazy"
-                className="w-full rounded-xl border border-white/10 max-h-[560px] object-contain object-top bg-black/30"
-              />
-            ))}
+          <div className="mt-8 sm:mt-10">
+            <ImageMarquee
+              images={screenshots}
+              direction="left"
+              title={project.title}
+              aspect={project.imageAspect ?? "portrait"}
+              imageAspects={project.imageAspects}
+            />
           </div>
         )}
       </article>

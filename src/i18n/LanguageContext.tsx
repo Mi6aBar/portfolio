@@ -75,3 +75,9 @@ export function useProjectDescription(projectId: string) {
   const projects = t.projects as Record<string, { description: string }>;
   return projects[projectId]?.description ?? "";
 }
+
+export function useProjectDetail(projectId: string) {
+  const { t } = useLanguage();
+  const projects = t.projects as Record<string, { detail?: string }>;
+  return projects[projectId]?.detail ?? "";
+}
