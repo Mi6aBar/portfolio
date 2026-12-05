@@ -10,7 +10,7 @@ export function OtherSection() {
   return (
     <section
       id="music"
-      className="max-md:py-0 md:py-8 px-4 sm:px-6 w-full bg-[#0F0F0F] md:border-t md:border-white/5 md:bg-gradient-to-b md:from-transparent md:to-white/[0.02] scroll-mt-11"
+      className="max-md:pt-0 max-md:pb-32 md:py-8 px-4 sm:px-6 w-full bg-[#0F0F0F] md:border-t md:border-white/5 md:bg-gradient-to-b md:from-transparent md:to-white/[0.02] scroll-mt-11"
     >
       <div className="max-w-7xl mx-auto">
         <MobileSectionSpoiler
@@ -30,7 +30,7 @@ export function OtherSection() {
                   {MUSIC.artist}
                 </span>
               </span>
-              <span className="flex items-center gap-1 shrink-0">
+              <span className="flex items-center gap-1 shrink-0 max-md:mr-16">
                 {MUSIC.platforms.slice(0, 4).map((platform) => (
                   <img
                     key={platform.id}
@@ -44,7 +44,7 @@ export function OtherSection() {
             </span>
           }
         >
-          <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,320px)_1fr] gap-3 sm:gap-4 lg:gap-8 items-start max-md:pb-28">
+          <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,320px)_1fr] gap-3 sm:gap-4 lg:gap-8 items-start">
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}

@@ -55,6 +55,13 @@ function parseFeatureDetail(detail: string): DetailNode[] {
   return nodes;
 }
 
+function isTrialWarning(text: string) {
+  return (
+    text.startsWith("Внимание:") ||
+    text.startsWith("Attention:")
+  );
+}
+
 function FeatureDetail({ detail }: { detail: string }) {
   const nodes = parseFeatureDetail(detail);
 
@@ -64,7 +71,9 @@ function FeatureDetail({ detail }: { detail: string }) {
         node.type === "paragraph" ? (
           <p
             key={index}
-            className="text-sm sm:text-base text-white/70 leading-relaxed mt-4 first:mt-0"
+            className={`text-sm sm:text-base leading-relaxed mt-4 first:mt-0 ${
+              isTrialWarning(node.text) ? "text-red-300/80" : "text-white/70"
+            }`}
           >
             {node.text}
           </p>

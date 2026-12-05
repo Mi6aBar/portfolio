@@ -46,7 +46,7 @@ export function BackToTop() {
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       aria-label={t.backToTop}
       style={{ bottom: `${bottom}px` }}
-      className="fixed right-4 sm:right-6 z-40 inline-flex items-center gap-1.5 rounded-full glass-pill px-3 py-2 text-[10px] uppercase tracking-widest text-white/70 hover:text-white transition-[color,bottom] duration-200"
+      className="fixed left-4 md:left-auto md:right-6 z-40 inline-flex items-center gap-1.5 rounded-full glass-pill px-3 py-2 text-[10px] uppercase tracking-widest text-white/70 hover:text-white transition-[color,bottom] duration-200"
     >
       <ArrowUp className="w-3.5 h-3.5" />
       <span className="hidden sm:inline">{t.backToTop}</span>

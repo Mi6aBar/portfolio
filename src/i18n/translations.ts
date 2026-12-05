@@ -77,10 +77,10 @@ export const translations = {
     projects: {
       sea_apks: {
         description:
-          "Канал с собранием полезных ресурсов для моряков и не только.",
+          "Канал с собранием полезных ресурсов для моряков и не только",
       },
       sea_apps_other: {
-        description: "Хранилище с другими приложениями, найденными в сети.",
+        description: "Хранилище с другими приложениями, найденными в сети",
       },
       sudovodgmu: {
         description:
@@ -252,9 +252,11 @@ Material Design 3
       },
       sire: {
         description:
-          "SIRE 2.0 — это профессиональное мобильное приложение для специалистов морской отрасли. Оно предоставляет полный доступ к структуре SIRE 2.0 (Ship Inspection Report) с удобной навигацией, мощным поиском, системой избранного и заметок.",
+          "SIRE 2.0 — это профессиональное мобильное приложение для специалистов морской отрасли. Оно предоставляет полный доступ к структуре SIRE 2.0 (Ship Inspection Report) с удобной навигацией, мощным поиском, системой избранного и заметок",
         detail:
-          `SIRE 2.0 — это профессиональное мобильное приложение для специалистов морской отрасли. Оно предоставляет полный доступ к структуре SIRE 2.0 (Ship Inspection Report) с удобной навигацией, мощным поиском, системой избранного и заметок.
+          `Внимание: После бесплатного пробного периода пользоваться приложением без оплаты не получится!
+
+SIRE 2.0 — это профессиональное мобильное приложение для специалистов морской отрасли. Оно предоставляет полный доступ к структуре SIRE 2.0 (Ship Inspection Report) с удобной навигацией, мощным поиском, системой избранного и заметок.
 
 Основные функции приложения:
 
@@ -303,7 +305,7 @@ Material Design 3
       },
       seacalculator: {
         description:
-          "Профессиональное мобильное приложение для морских навигационных расчетов, предназначенное для моряков, капитанов и судоводителей.",
+          "Профессиональное мобильное приложение для морских навигационных расчетов, предназначенное для моряков, капитанов и судоводителей",
         detail:
           `Профессиональное мобильное приложение для морских навигационных расчетов, предназначенное для моряков, капитанов и судоводителей.
 
@@ -443,9 +445,7 @@ Material Design 3
 Количество вещества: Киломоли, моли, миллимоли и микромоли.
 Сила: Ньютоны, килоньютоны, миллиньютоны, дины, килограмм-силы, грамм-силы, фунт-силы (lbf) и унция-силы (ozf).
 Освещенность: Люксы, фут-свечи, метр-свечи и единицы пламени.
-Электричество: Амперы, миллиамперы, вольты, милливольты, омы, ватты и киловатты.
-
-Почта: mishabar1997s@yandex.ru`,
+Электричество: Амперы, миллиамперы, вольты, милливольты, омы, ватты и киловатты.`,
       },
       dreams: {
         description:
@@ -531,10 +531,10 @@ Material Design 3
     projects: {
       sea_apks: {
         description:
-          "A channel with useful resources for seafarers and beyond.",
+          "A channel with useful resources for seafarers and beyond",
       },
       sea_apps_other: {
-        description: "A vault of other apps found online.",
+        description: "A vault of other apps found online",
       },
       sudovodgmu: {
         description:
@@ -706,9 +706,11 @@ Works completely offline`,
       },
       sire: {
         description:
-          "SIRE 2.0 is a professional mobile app for maritime industry specialists. Full access to the SIRE 2.0 structure (Ship Inspection Report) with easy navigation, powerful search, favorites and notes.",
+          "SIRE 2.0 is a professional mobile app for maritime industry specialists. Full access to the SIRE 2.0 structure (Ship Inspection Report) with easy navigation, powerful search, favorites and notes",
         detail:
-          `SIRE 2.0 is a professional mobile app for maritime industry specialists. It provides full access to the SIRE 2.0 structure (Ship Inspection Report) with convenient navigation, powerful search, and a favorites and notes system.
+          `Attention: After the free trial period, the app cannot be used without payment!
+
+SIRE 2.0 is a professional mobile app for maritime industry specialists. It provides full access to the SIRE 2.0 structure (Ship Inspection Report) with convenient navigation, powerful search, and a favorites and notes system.
 
 Main features of the app:
 
@@ -757,7 +759,7 @@ The app is in English.`,
       },
       seacalculator: {
         description:
-          "Professional mobile app for marine navigation calculations, designed for seafarers, captains and ship handlers.",
+          "Professional mobile app for marine navigation calculations, designed for seafarers, captains and ship handlers",
         detail:
           `A professional mobile app for marine navigation calculations, made for seafarers, captains, and navigating officers.
 
@@ -897,9 +899,7 @@ Solution concentration: Moles, millimoles, and micromoles per cubic meter, per c
 Amount of substance: Kilomoles, moles, millimoles, and micromoles.
 Force: Newtons, kilonewtons, millinewtons, dynes, kilogram-force, gram-force, pound-force (lbf), and ounce-force (ozf).
 Illuminance: Lux, foot-candles, meter-candles, and flame units.
-Electricity: Amperes, milliamperes, volts, millivolts, ohms, watts, and kilowatts.
-
-Email: mishabar1997s@yandex.ru`,
+Electricity: Amperes, milliamperes, volts, millivolts, ohms, watts, and kilowatts.`,
       },
       dreams: {
         description:
