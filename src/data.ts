@@ -97,6 +97,30 @@ export const TELEGRAM_PROJECTS: Project[] = [
 
 export const ANDROID_APPS: Project[] = [
   {
+    id: "navipro",
+    title: "Navi Pro",
+    platform: "android",
+    link: "",
+    iconUrl: "./icons/apps/navi-pro.png",
+    images: [
+      "./images/screenshots/navi-pro/01.jpg",
+      "./images/screenshots/navi-pro/02.jpg",
+      "./images/screenshots/navi-pro/03.jpg",
+      "./images/screenshots/navi-pro/04.jpg",
+      "./images/screenshots/navi-pro/05.jpg",
+      "./images/screenshots/navi-pro/06.jpg",
+      "./images/screenshots/navi-pro/07.jpg",
+      "./images/screenshots/navi-pro/08.jpg",
+      "./images/screenshots/navi-pro/09.jpg",
+      "./images/screenshots/navi-pro/10.jpg",
+      "./images/screenshots/navi-pro/11.jpg",
+      "./images/screenshots/navi-pro/12.jpg",
+      "./images/screenshots/navi-pro/13.jpg",
+      "./images/screenshots/navi-pro/14.jpg",
+      "./images/screenshots/navi-pro/15.jpg",
+    ],
+  },
+  {
     id: "impacatalogue",
     title: "IMPA Finder",
     platform: "android",

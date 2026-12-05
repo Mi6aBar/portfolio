@@ -56,20 +56,22 @@ function AppCard({ project, index }: { project: Project; index: number }) {
         </span>
       </Link>
 
-      <a
-        href={project.link}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={`inline-flex items-center gap-1.5 text-[10px] sm:text-xs uppercase tracking-widest text-white/70 ${linkHover} transition-colors border-b border-white/20 pb-1 hover:border-current`}
-      >
-        <img
-          src={RUSTORE_ICON}
-          alt=""
-          className="w-4 h-4 shrink-0 object-contain rounded-[5px]"
-        />
-        {t.apps.rustore}
-        <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
-      </a>
+      {project.link ? (
+        <a
+          href={project.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`inline-flex items-center gap-1.5 text-[10px] sm:text-xs uppercase tracking-widest text-white/70 ${linkHover} transition-colors border-b border-white/20 pb-1 hover:border-current`}
+        >
+          <img
+            src={RUSTORE_ICON}
+            alt=""
+            className="w-4 h-4 shrink-0 object-contain rounded-[5px]"
+          />
+          {t.apps.rustore}
+          <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
+        </a>
+      ) : null}
     </motion.div>
   );
 }

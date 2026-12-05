@@ -97,6 +97,113 @@ export const translations = {
         description:
           "Бот для получения официальных курсов иностранных валют к рублю РФ от Центрального банка",
       },
+      navipro: {
+        description:
+          "Navi Pro — Android-приложение для планирования морских переходов. В нём можно построить и отредактировать маршрут, рассчитать ETA, проверить навигационные предупреждения и подготовить PDF-отчёт или файл для ECDIS",
+        detail:
+          `Navi Pro — Android-приложение для планирования морских переходов. В нём можно построить и отредактировать маршрут, рассчитать ETA, проверить навигационные предупреждения и подготовить PDF-отчёт или файл для ECDIS.
+
+Планирование перехода — Route
+Построение маршрута между портами и произвольными позициями по встроенной сети морских путей.
+До 20 портов и позиций в одном переходе. Точки можно добавлять, вставлять между существующими, менять местами и удалять.
+Поиск портов по названию и коду UN/LOCODE. В справочнике также доступны дополнительные порты из ADMIRALTY Digital Publications.
+Добавление точки по широте и долготе, касанием карты или из сохранённых позиций.
+Расчёт общей дистанции и расстояний между портами в морских милях. Общую дистанцию можно скопировать.
+Управление каналами, проливами и другими узловыми точками маршрутизации. Доступны поиск, избранное, ручное открытие и закрытие точек, сброс к исходным настройкам и переход к слою каналов на карте.
+Возможность учитывать ограничения каналов, обходить участки в районах с сообщениями о пиратстве и учитывать экологические и навигационные ограничения при выборе пути.
+Перестроение маршрута после изменения портов или условий маршрутизации.
+
+Редактирование маршрута — Editor
+Таблица путевых точек с координатами, нумерацией и дистанциями.
+Редактирование координат в таблице и перетаскивание точек на карте.
+Добавление точки в конец маршрута, вставка в ближайший участок и удаление точки касанием карты.
+Выбор ортодромии или локсодромии для участков. Все участки можно перевести на локсодромию одной командой.
+Измерение расстояния между выбранными путевыми точками.
+Отмена последней ручной правки или возврат к рассчитанной геометрии маршрута.
+Сводка по ECA / DECA с расстоянием внутри и вне зон.
+Сводка по Loadline Zones с начальной, определяющей и пересекаемыми зонами. Для сезонных районов учитываются дата и категория длины судна.
+Оценка EU ETS по всему переходу и по отдельным участкам с детализацией по портам захода.
+
+Расписание перехода — ETA и Preview
+Установка даты и времени отправления для построенного маршрута.
+Расчёт ETD, ETA и времени в пути по каждому участку и по переходу в целом. Время отображается в местном формате и UTC.
+Настройка скорости, погодной поправки и стоянки в порту. Скорость и погодную поправку можно применить сразу ко всем участкам.
+Автоматический выбор часовых поясов с возможностью указать смещение вручную.
+Быстрый сдвиг времени отправления на час или сутки вперёд и назад.
+Preview показывает расчётное движение судна по карте. Можно перематывать переход и менять шаг перемотки.
+В Preview отображаются координаты, пройденная и общая дистанция, текущий участок, местное время, статус «в пути» или «в порту» и пересечение линии перемены дат.
+
+Карта, координаты и измерения
+Несколько светлых и тёмных подложек, включая Chart, Dark и Nauto.
+Офлайн-карты. Базовые карты Chart, Dark и Nauto встроены в приложение и доступны без интернета. Более детальные тайлы сохраняются в кэше при просмотре онлайн.
+Команды перехода к введённым координатам, показа всего маршрута и возврата к обзору мира.
+Индикатор масштаба карты и общей дистанции выбранного маршрута.
+Position at tap показывает координаты выбранной точки, ближайший порт, расстояние до маршрута и информацию из слоёв в этой позиции. Карточку можно перемещать по экрану.
+Сохранение именованных позиций и повторное использование их при планировании.
+Линейка для измерения расстояния по нескольким точкам в морских милях, с выбором ортодромии или локсодромии.
+Управление подписями городов, стран и путевых точек, отображением границ государств и территориальных вод.
+
+Слои карты — Layers
+Экологические и регуляторные районы: ECA / DECA, MARPOL, PSSA, INL, Areas to be Avoided, районы ограничения скорости и Loadline Zones.
+Организация движения: схемы разделения движения IMO, архипелаговые морские коридоры, районы судовых донесений, каналы и проливы.
+Безопасность и связь: районы пиратства, JWC War Areas, районы NAVAREA и станции NAVTEX.
+Покрытие изданий: ADLL, ADRS, e-NP, Total Tide, Routeing Charts, Security Charts, российские лоции, списки огней и морские карты.
+Объекты ADMIRALTY: огни, AtoN, радиолокационные ответчики, AIS AtoN, порты, VTS, радиостанции и пункты донесений. Карточку объекта можно открыть с карты.
+Отдельные карты часовых поясов и грузовых марок, слой морских портов и слои действующих T&P ADC и T&P NTM.
+
+Навигационные предупреждения — NautoShark
+Получение действующих навигационных предупреждений вдоль маршрута через Get warnings.
+Использование текущего перехода Navi Pro или маршрута из внешнего файла.
+Настройка ширины коридора: готовые значения 5, 10, 25 и 50 морских миль или своё значение от 1 до 500 миль по обе стороны маршрута.
+Отображение полученных предупреждений на карте в виде точек, линий и полигонов. Они остаются видимыми после сворачивания панели.
+Просмотр текста предупреждения касанием объекта на карте.
+Отдельный Warnings PDF по выбранному коридору.
+Экспорт предупреждений для Furuno, JRC CSV, JRC UCH, JRC UCHM, Transas, Sperry и SEAiq.
+Возможность собрать файл ECDIS и PDF с предупреждениями в один ZIP.
+
+ADMIRALTY Digital Publications — ADP
+Просмотр и поиск по портовым записям, огням, средствам навигационного оборудования, радиостанциям, VTS и системам судовых донесений.
+Поиск по названию, номеру и тексту записи. Доступны фильтры по слоям и отдельный поиск по диаграммам.
+Карточки объектов с данными публикации, координатами, текстом и связанными схемами, если они есть в записи.
+Переход от карточки к объекту на карте и открытие карточки касанием объекта.
+Полноэкранный просмотр диаграмм с выходом по свайпу вниз.
+Проверка установленной недели и доступных обновлений UKHO. Приложение подбирает необходимые пакеты и устанавливает их по порядку.
+Импорт скачанных пакетов из файлов, переход к загрузкам UKHO и скачивание полного пакета ADP для Windows.
+
+Временные и предварительные извещения — ADC T&P и NTM T&P
+ADC T&P использует данные ADMIRALTY Digital Catalogue. Есть проверка обновлений UKHO, установка каталога и импорт скачанного файла.
+NTM T&P собирается по выпускам ADMIRALTY Notices to Mariners. Доступны проверка и загрузка обновлений, а также импорт PDF и JSON и перестроение базы из сохранённых выпусков.
+В NTM T&P можно искать извещения по номеру, району, теме и номеру карты, а также просматривать их по географическим районам.
+Карточки содержат текст извещения, номера затронутых карт и координаты. Извещения с геометрией можно открыть на карте.
+В обоих разделах доступен отбор извещений по коридору текущего или импортированного маршрута, просмотр результатов на карте и отдельный PDF.
+Экспорт T&P в пользовательские слои ECDIS для Furuno 3.x, Furuno 5.x, JRC CSV, JRC UCH, JRC UCHM, Transas AIZ, Sperry и SEAiq.
+
+Сохранение, импорт и экспорт маршрутов — Files
+Сохранение переходов во внутреннюю библиотеку под своим именем. Вместе с маршрутом сохраняются ручные правки и данные расписания.
+Загрузка, перезапись и удаление сохранённых маршрутов.
+Импорт готовых маршрутов с предварительным просмотром, сохранением путевых точек и возможностью присоединить файл к началу или концу построенного перехода.
+Быстрый экспорт маршрута в GPX, KML, CSV, TXT, RTZ и RUX.
+Дополнительные форматы маршрутов для Furuno, JRC, Transas, Wärtsilä NACOS, Kongsberg, eGlobe, Raytheon Anschütz, Sperry Marine, SIMRAD, MaxSea и других систем.
+Передача экспортированного файла через стандартное меню Android.
+
+PDF-отчёт по переходу
+Настраиваемый состав отчёта. Можно выбрать карту маршрута, карту часовых поясов, Loadline Map, таблицы участков и путевых точек.
+Сводка перехода с дистанциями, расписанием и данными ETA, если они рассчитаны.
+Разделы ECA / DECA, Loadline Zones и EU ETS.
+Таблицы пересечения районов и покрытия навигационных изданий по каждому участку и по всему маршруту.
+Разделы T&P ADC и T&P NTM с отдельной настройкой ширины коридора для каждого источника.
+Сводка по публикациям ADP и приложение с доступными досье и диаграммами.
+Создание PDF в фоне с индикатором прогресса. Готовым отчётом можно поделиться из приложения. Обновления и экспорт запускаются по очереди.
+
+Настройки и доступ
+Светлая, тёмная и системная тема, интерфейсы Classic и Glass (Beta).
+Настройка подписей под значками, нумерации путевых точек, положения панели и жестов сворачивания и разворачивания. На планшетах от 7″ в альбомной ориентации панель навигации помещается в одну строку.
+Режим «держать экран включённым», подтверждение удаления, настройка поведения карточки позиции и подтверждение закрытия Preview.
+Просмотр и очистка кэша карт.
+Активация приложения на устройстве по email. Оплата через ЮKassa картой, СБП или SberPay, либо через Telegram Stars.
+После активации приложение открывается офлайн, а при наличии сети проверяет доступ в фоне. На экране оплаты есть проверка доступа, смена email и сброс незавершённой попытки оплаты.
+Поддержка и ссылки на другие проекты разработчика. Support · NAV ASSISTANT · SEA APPS`,
+      },
       impacatalogue: {
         description:
           "IMPA Finder — приложение для поиска и управления товарами из каталога IMPA. Более 50 000 позиций, умный поиск, корзина заказов и экспорт в Excel",
@@ -437,6 +544,113 @@ Material Design 3
       usd_rub: {
         description:
           "Bot for official foreign exchange rates against the Russian ruble from the Central Bank",
+      },
+      navipro: {
+        description:
+          "Navi Pro is an Android app for marine passage planning. It lets you build and edit routes, calculate ETAs, check navigational warnings, and prepare PDF reports or export files for ECDIS",
+        detail:
+          `Navi Pro is an Android app for marine passage planning. It lets you build and edit routes, calculate ETAs, check navigational warnings, and prepare PDF reports or export files for ECDIS.
+
+Passage planning — Route
+Build routes between ports and custom positions using the built-in marine routing network.
+Plan a passage with up to 20 ports and positions. Add, insert, reorder, or remove points.
+Search for ports by name or UN/LOCODE. The directory also includes additional ports from ADMIRALTY Digital Publications.
+Add a position by entering latitude and longitude, tapping the map, or selecting a saved position.
+Calculate total passage distance and distances between ports in nautical miles. Copy the total distance to the clipboard.
+Manage canals, straits, and other routing chokepoints. Search the list, mark favourites, open or close individual points, restore the defaults, or open the canal layer on the map.
+Configure routing to account for canal restrictions, avoid route segments in areas with reported piracy, and factor in environmental and navigational restrictions.
+Rebuild the route after changing port calls or routing conditions.
+
+Route editing — Editor
+View a waypoint table with coordinates, numbering, and distances.
+Edit coordinates in the table or drag waypoints directly on the map.
+Tap the map to append a waypoint, insert one into the nearest leg, or delete an existing waypoint.
+Choose great-circle or rhumb-line routing for individual segments. Set all segments to rhumb lines in one step.
+Measure the distance between selected waypoints.
+Undo the last manual edit or restore the original calculated route.
+Review distances inside and outside ECA / DECA zones.
+Review the initial, governing, and crossed load line zones. Seasonal zones account for the date and vessel length category.
+Review EU ETS estimates for the full passage and individual legs, with a breakdown by port call.
+
+Passage schedule — ETA and Preview
+Set a departure date and time for a built route.
+Calculate ETD, ETA, and steaming time for each leg and the full passage. Times are shown in local time and UTC.
+Set speed, a weather factor, and time in port. Apply speed and weather settings to all legs in one step.
+Use automatic time zones or enter an offset manually.
+Move the departure time forward or back by an hour or a day using quick controls.
+Use Preview to follow the vessel's calculated progress on the map. Scrub through the passage and adjust the scrubbing step.
+See coordinates, distance travelled, total distance, current leg, local time, whether the vessel is underway or in port, and International Date Line crossings.
+
+Map, coordinates, and measurements
+Choose from several light and dark basemaps, including Chart, Dark, and Nauto.
+Offline maps. Base maps for Chart, Dark, and Nauto are built in and available without an internet connection. More detailed tiles are cached as you browse online.
+Jump to entered coordinates, fit the full route on screen, or return to the world view.
+See the map scale and the total distance of the selected route.
+Use Position at tap to see coordinates, the nearest port, distance to the route, and information from map layers at the selected position. Move the card around the screen as needed.
+Save named positions and reuse them when planning a passage.
+Measure distances across several points in nautical miles using either great-circle or rhumb-line distances.
+Control city, country, and waypoint labels, as well as state borders and territorial waters.
+
+Map layers — Layers
+Environmental and regulatory areas: ECA / DECA, MARPOL, PSSA, INL, Areas to be Avoided, speed restriction areas, and Loadline Zones.
+Traffic organisation: IMO traffic separation schemes, archipelagic sea lanes, ship reporting areas, canals, and straits.
+Security and communications: piracy areas, JWC War Areas, NAVAREA boundaries, and NAVTEX stations.
+Publication coverage: ADLL, ADRS, e-NP, Total Tide, Routeing Charts, Security Charts, Russian Sailing Directions, Lists of Lights, and nautical charts.
+ADMIRALTY features: lights, aids to navigation, racons, AIS AtoN, ports, VTS, radio stations, and reporting points. Open a feature's details directly from the map.
+Dedicated time zone and load line maps, a seaports layer, and layers for current ADC T&P and NTM T&P notices.
+
+Navigational warnings — NautoShark
+Retrieve current navigational warnings along a route using Get warnings.
+Use the current Navi Pro route or import a route from a file.
+Set the corridor to 5, 10, 25, or 50 nautical miles, or enter a custom distance of 1 to 500 nautical miles on either side of the route.
+Display warnings as points, lines, and polygons on the map. They remain visible when the panel is collapsed.
+Tap a warning on the map to read its text.
+Generate a separate Warnings PDF for the selected corridor.
+Export warnings for Furuno, JRC CSV, JRC UCH, JRC UCHM, Transas, Sperry, and SEAiq.
+Bundle the ECDIS file and the warnings PDF into one ZIP archive.
+
+ADMIRALTY Digital Publications — ADP
+Browse and search port records, lights, aids to navigation, radio stations, VTS, and ship reporting systems.
+Search by name, number, or record text. Filter by layer or search diagrams separately.
+Open feature records with publication details, coordinates, text, and related diagrams where available.
+Jump from a record to its map location or tap a feature on the map to open its record.
+View diagrams full screen and swipe down to exit.
+Check the installed week and available UKHO updates. The app selects the required packages and installs them in order.
+Import previously downloaded packages, open the UKHO downloads page, or download the full ADP package for Windows.
+
+Temporary and Preliminary Notices — ADC T&P and NTM T&P
+ADC T&P uses ADMIRALTY Digital Catalogue data. Check for UKHO updates, install the catalogue, or import a downloaded file.
+NTM T&P is built from ADMIRALTY Notices to Mariners. Check for and download updates, import PDF or JSON files, and rebuild the database from saved editions.
+Search NTM T&P notices by notice number, area, subject, or chart number, or browse by geographical area.
+Read notice text, affected chart numbers, and coordinates. Display notices with geographic data on the map.
+In either section, filter notices within a corridor around the current or imported route, view the results on the map, and generate a separate PDF.
+Export T&P notices as ECDIS user charts for Furuno 3.x, Furuno 5.x, JRC CSV, JRC UCH, JRC UCHM, Transas AIZ, Sperry, and SEAiq.
+
+Saving, importing, and exporting routes — Files
+Save passages to the in-app route library under a name of your choice. Manual edits and schedule settings are saved with the route.
+Load, overwrite, or delete saved routes.
+Preview and open a route file with its original waypoints, or join it to the start or end of a built passage.
+Export routes directly to GPX, KML, CSV, TXT, RTZ, and RUX.
+Export route formats for Furuno, JRC, Transas, Wärtsilä NACOS, Kongsberg, eGlobe, Raytheon Anschütz, Sperry Marine, SIMRAD, MaxSea, and other systems.
+Share exported files through the standard Android share menu.
+
+Passage PDF report
+Choose which sections to include, such as the route map, time zone map, Loadline Map, leg tables, and waypoint tables.
+Include a passage summary with distances, schedule, and ETA information when available.
+Include ECA / DECA, Loadline Zones, and EU ETS sections.
+Review area crossings and nautical publication coverage for each leg and for the full route.
+Include ADC T&P and NTM T&P sections with a separate corridor width for each source.
+Include an ADP publications summary and an appendix with available feature records and diagrams.
+Generate the PDF in the background with a progress indicator and share it from the app when it's ready. Updates and exports run one at a time.
+
+Settings and access
+Choose a light, dark, or system theme and switch between Classic and Glass (Beta) interfaces.
+Configure labels under icons, waypoint numbering, panel placement, and swipe gestures to expand or collapse the panel. On tablets 7″ and larger, the navigation bar fits in one row in landscape orientation.
+Keep the screen on while planning, enable deletion confirmations, adjust how the position card behaves, and require confirmation before closing Preview.
+View and clear the map cache.
+Activate the app on your device using an email address. Pay by card, SBP, or SberPay via YooKassa, or use Telegram Stars.
+After activation, open the app offline. When an internet connection is available, access is checked in the background. The payment screen lets you check access, change your email address, or reset an unfinished payment attempt.
+Get support and explore other projects from the developer. Support · NAV ASSISTANT · SEA APPS`,
       },
       impacatalogue: {
         description:

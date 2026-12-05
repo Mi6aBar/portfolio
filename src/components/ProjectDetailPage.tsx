@@ -47,16 +47,18 @@ function ProjectDetail({ project }: { project: Project }) {
             <span className="text-[10px] uppercase tracking-widest text-white/40">{t.apps.platform}</span>
             <h1 className="text-3xl sm:text-4xl tracking-tighter mt-2 text-white">{project.title}</h1>
 
-            <a
-              href={project.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-2 px-4 py-2.5 rounded-full glass-pill text-[10px] sm:text-xs uppercase tracking-widest text-white/80 transition-colors hover:text-orange-400 hover:border-orange-400/70"
-            >
-              <img src={assetUrl(RUSTORE_ICON)} alt="" className="w-4 h-4 shrink-0 object-contain rounded-[5px]" />
-              {t.apps.openRustore}
-              <ArrowUpRight className="w-4 h-4 shrink-0" />
-            </a>
+            {project.link ? (
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center gap-2 px-4 py-2.5 rounded-full glass-pill text-[10px] sm:text-xs uppercase tracking-widest text-white/80 transition-colors hover:text-orange-400 hover:border-orange-400/70"
+              >
+                <img src={assetUrl(RUSTORE_ICON)} alt="" className="w-4 h-4 shrink-0 object-contain rounded-[5px]" />
+                {t.apps.openRustore}
+                <ArrowUpRight className="w-4 h-4 shrink-0" />
+              </a>
+            ) : null}
           </div>
         </div>
 

@@ -71,20 +71,22 @@ export function AppExpandedPanel({
             )}
             <p className="text-xs sm:text-sm text-white/65 leading-snug mb-4">{description}</p>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] uppercase tracking-widest text-white/70 ${linkHover} transition-colors border-b border-white/20 pb-0.5 hover:border-current`}
-              >
-                <img
-                  src={linkIcon}
-                  alt=""
-                  className="w-4 h-4 sm:w-5 sm:h-5 shrink-0 object-contain rounded-[5px]"
-                />
-                <span>{actionLabel}</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </a>
+              {project.link ? (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] uppercase tracking-widest text-white/70 ${linkHover} transition-colors border-b border-white/20 pb-0.5 hover:border-current`}
+                >
+                  <img
+                    src={linkIcon}
+                    alt=""
+                    className="w-4 h-4 sm:w-5 sm:h-5 shrink-0 object-contain rounded-[5px]"
+                  />
+                  <span>{actionLabel}</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </a>
+              ) : null}
               {detailPath && (
                 <Link
                   to={detailPath}
@@ -108,16 +110,18 @@ export function AppExpandedPanel({
           </div>
         </div>
 
-        <div className="flex-1 min-w-0 w-full">
-          <ImageMarquee
-            images={project.images}
-            direction={direction}
-            index={index}
-            title={project.title}
-            aspect={project.imageAspect ?? "portrait"}
-            imageAspects={project.imageAspects}
-          />
-        </div>
+        {project.images.length > 0 && (
+          <div className="flex-1 min-w-0 w-full">
+            <ImageMarquee
+              images={project.images}
+              direction={direction}
+              index={index}
+              title={project.title}
+              aspect={project.imageAspect ?? "portrait"}
+              imageAspects={project.imageAspects}
+            />
+          </div>
+        )}
       </div>
     </div>
   );
