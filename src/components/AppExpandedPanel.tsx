@@ -71,6 +71,17 @@ export function AppExpandedPanel({
             )}
             <p className="text-xs sm:text-sm text-white/65 leading-snug mb-4">{description}</p>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              {project.downloadUrl ? (
+                <a
+                  href={project.downloadUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] uppercase tracking-widest text-white/70 ${linkHover} transition-colors border-b border-white/20 pb-0.5 hover:border-current`}
+                >
+                  <span>{t.apps.downloadTelegram}</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </a>
+              ) : null}
               {project.link ? (
                 <a
                   href={project.link}

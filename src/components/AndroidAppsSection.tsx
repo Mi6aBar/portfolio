@@ -56,6 +56,18 @@ function AppCard({ project, index }: { project: Project; index: number }) {
         </span>
       </Link>
 
+      {project.downloadUrl ? (
+        <a
+          href={project.downloadUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`inline-flex items-center gap-1.5 text-[10px] sm:text-xs uppercase tracking-widest text-white/70 ${linkHover} transition-colors border-b border-white/20 pb-1 hover:border-current`}
+        >
+          {t.apps.downloadTelegram}
+          <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
+        </a>
+      ) : null}
+
       {project.link ? (
         <a
           href={project.link}

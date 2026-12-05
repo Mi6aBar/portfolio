@@ -434,19 +434,19 @@ body {
 }
 
 .marquee-track-left {
-  animation: marquee-left 88s linear infinite;
+  animation: marquee-left 176s linear infinite;
 }
 
 .marquee-track-right {
-  animation: marquee-right 88s linear infinite;
+  animation: marquee-right 176s linear infinite;
 }
 
 .marquee-track-landscape.marquee-track-left {
-  animation-duration: 112s;
+  animation-duration: 224s;
 }
 
 .marquee-track-landscape.marquee-track-right {
-  animation-duration: 112s;
+  animation-duration: 224s;
 }
 
 .marquee-track-paused {

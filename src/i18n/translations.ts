@@ -42,6 +42,7 @@ export const translations = {
       platform: "Android App",
       rustore: "RuStore",
       openRustore: "Открыть в RuStore",
+      downloadTelegram: "Скачать в Телеграм",
       details: "Подробнее",
       expand: "Скриншоты",
       collapse: "Свернуть",
@@ -201,8 +202,7 @@ PDF-отчёт по переходу
 Режим «держать экран включённым», подтверждение удаления, настройка поведения карточки позиции и подтверждение закрытия Preview.
 Просмотр и очистка кэша карт.
 Активация приложения на устройстве по email. Оплата через ЮKassa картой, СБП или SberPay, либо через Telegram Stars.
-После активации приложение открывается офлайн, а при наличии сети проверяет доступ в фоне. На экране оплаты есть проверка доступа, смена email и сброс незавершённой попытки оплаты.
-Поддержка и ссылки на другие проекты разработчика. Support · NAV ASSISTANT · SEA APPS`,
+После активации приложение открывается офлайн, а при наличии сети проверяет доступ в фоне. На экране оплаты есть проверка доступа, смена email и сброс незавершённой попытки оплаты.`,
       },
       impacatalogue: {
         description:
@@ -490,6 +490,7 @@ Material Design 3
       platform: "Android App",
       rustore: "RuStore",
       openRustore: "Open in RuStore",
+      downloadTelegram: "Download on Telegram",
       details: "Details",
       expand: "Screenshots",
       collapse: "Collapse",
@@ -649,8 +650,7 @@ Configure labels under icons, waypoint numbering, panel placement, and swipe ges
 Keep the screen on while planning, enable deletion confirmations, adjust how the position card behaves, and require confirmation before closing Preview.
 View and clear the map cache.
 Activate the app on your device using an email address. Pay by card, SBP, or SberPay via YooKassa, or use Telegram Stars.
-After activation, open the app offline. When an internet connection is available, access is checked in the background. The payment screen lets you check access, change your email address, or reset an unfinished payment attempt.
-Get support and explore other projects from the developer. Support · NAV ASSISTANT · SEA APPS`,
+After activation, open the app offline. When an internet connection is available, access is checked in the background. The payment screen lets you check access, change your email address, or reset an unfinished payment attempt.`,
       },
       impacatalogue: {
         description:

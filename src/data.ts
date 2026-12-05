@@ -12,6 +12,7 @@ export type Project = {
   title: string;
   platform: ProjectPlatform;
   link: string;
+  downloadUrl?: string;
   iconUrl?: string;
   images: string[];
   imageAspect?: ImageAspect;
@@ -101,6 +102,7 @@ export const ANDROID_APPS: Project[] = [
     title: "Navi Pro",
     platform: "android",
     link: "",
+    downloadUrl: "https://t.me/sea_apks/496",
     iconUrl: "./icons/apps/navi-pro.png",
     images: [
       "./images/screenshots/navi-pro/01.jpg",
