@@ -208,43 +208,43 @@ PDF-отчёт по переходу
         description:
           "IMPA Finder — приложение для поиска и управления товарами из каталога IMPA. Более 50 000 позиций, умный поиск, корзина заказов и экспорт в Excel",
         detail:
-          `Внимание: После бесплатного пробного периода пользоваться приложением без оплаты не получится! 
-Полный каталог IMPA
+          `Внимание: После бесплатного пробного периода пользоваться приложением без оплаты не получится!
 
+Полный каталог IMPA
 Более 50,000 товаров морского снабжения с кодами IMPA
 Иерархическая структура: разделы → категории → подкатегории
 Детальная информация о каждом товаре с изображениями
 
-Умный поиск:
+Умный поиск
 Поиск по коду IMPA (от 2 цифр)
 Поиск по описанию, категории или любому текстовому полю
 Автоматическая перестановка слов при отсутствии результатов
 Мгновенные результаты при вводе
 История поиска
 
-Корзина заказов:
+Корзина заказов
 Добавление товаров одним нажатием
 Управление количеством (+/-)
 Добавление комментариев к позициям
 Сохранение корзины между сессиями
 
-Экспорт данных:
+Экспорт данных
 Экспорт корзины в Excel (.xlsx)
 Экспорт в CSV
 Автоматическое форматирование столбцов
 Сохранение в папку Загрузки
 
-Просмотр изображений:
+Просмотр изображений
 Качественные фото товаров
 Полноэкранный просмотр с масштабированием
 Листание между товарами
 
-Адаптивные темы:
+Адаптивные темы
 Светлая тема
 Тёмная тема
 AMOLED чёрная тема (экономия батареи)
 
-Удобный интерфейс:
+Удобный интерфейс
 Material Design 3
 Бесконечная прокрутка без пагинации
 Карточный дизайн товаров
@@ -258,43 +258,43 @@ Material Design 3
 
 Основные функции приложения:
 
-Навигация по структуре SIRE 2.0:
+Навигация по структуре SIRE 2.0
 Иерархическая навигация по главам, подглавам и вопросам. Полный доступ к 12 главам SIRE 2.0, 74 подглавам и более чем 410 вопросам из библиотеки. Удобная система навигации с хлебными крошками для отслеживания местоположения, возможностью просмотра всех вопросов главы и развертывания разделов.
 
-Мощная система поиска:
+Мощная система поиска
 Полнотекстовый поиск по всем главам, подглавам и вопросам. История поиска сохраняет последние 20 запросов и обеспечивает быстрый доступ к ним. Мгновенные результаты с подсветкой совпадений и фильтрация по категориям и приоритетам.
 
-Система избранного:
+Система избранного
 Добавление вопросов в избранное одним нажатием. Раздел "Избранное" предоставляет быстрый доступ к важным вопросам, с возможностью поиска и фильтрации по категориям. Управление списком: добавление, удаление и очистка всех избранных вопросов.
 
-Система заметок:
+Система заметок
 Добавление персональных заметок к любому вопросу с возможностью редактирования и просмотра прямо в приложении. Удаление заметок одним нажатием. Экспорт вопросов с заметками в Excel и поиск по ним для быстрого доступа.
 
-Фильтр по должностям (Tagged Rank Filter):
+Фильтр по должностям (Tagged Rank Filter)
 Фильтрация вопросов по должностям, таким как Chief Engineer, Master и другим, с возможностью множественного выбора. Дополнительная фильтрация по главам, типам подразделов, категориям и приоритетам. Экспорт отфильтрованных вопросов в Excel с сохранением состояния фильтров.
 
-База данных инспекций (Inspections Base):
+База данных инспекций (Inspections Base)
 База данных реальных инспекций с записями наблюдений. Просмотр детальной информации с фильтрацией по компаниям-инспекторам, портам, уровням риска и категориям. Текстовый поиск по базе и экспорт отфильтрованных данных в Excel/PDF.
 
-Экран замечаний (Observations):
+Экран замечаний (Observations)
 Просмотр замечаний для конкретного вопроса. Детальная информация по каждому замечанию включает компанию-инспектора, порт, уровень риска, категорию, предмет и природу замечания, а также анализ причин и корректирующие действия. Экспорт замечаний по вопросу в Excel/PDF и удобный переход из карточки вопроса.
 
-Экспорт данных в Excel/PDF:
+Экспорт данных в Excel/PDF
 Экспорт всех вопросов, избранных, с заметками или отфильтрованных данных в Excel/PDF. Автоматическое форматирование файлов включает цветные заголовки, настройку ширины столбцов, перенос текста и оформление границ. Экспорт содержит полную информацию о вопросе, включая текст на английском и русском, категорию, главу, теги, ранги и пользовательские заметки.
 
-Двуязычная поддержка:
+Двуязычная поддержка
 Переключение языка на карточке вопроса с показом перевода для выбранного вопроса на русском языке.
 
-Статистика и аналитика:
+Статистика и аналитика
 Статистика базы данных: общее количество вопросов, глав, подглав и записей инспекций. Анализ распределения по уровням риска и категориям в инспекциях с процентным соотношением.
 
-Современный интерфейс:
+Современный интерфейс
 Интерфейс, выполненный в стиле Material Design 3, с анимациями и плавными переходами. Адаптивный дизайн для разных размеров экранов, поддержка темной темы и цветовая индикация приоритетов. Удобный карточный интерфейс с кнопкой прокрутки вверх и автоматическим скрытием элементов для улучшения пользовательского опыта.
 
-Система бэкапов: 
+Система бэкапов
 Возможность создания/восстановления бэкапов избранного и заметок в CSV.
 
-Дополнительные возможности:
+Дополнительные возможности
 Экран "О приложении" с описанием, статистикой и контактной информацией. Копирование текста вопросов, сохранение состояния при переходах, восстановление позиции скролла и очистка данных. Работа в офлайн-режиме без подключения к интернету.
 
 Приложение незаменимо для подготовки к инспекциям, изучения требований SIRE 2.0 и работы с базами данных инспекций.
@@ -309,88 +309,89 @@ Material Design 3
 
 Основные функции:
 
-- Калькулятор ETA (Estimated Time of Arrival)
-  - Расчет времени прибытия с учетом расстояния, скорости и временных зон
-  - Поддержка всех мировых временных зон (UTC-12 до UTC+14)
-  - Генерация таблицы с различными скоростями и соответствующими ETA
-  - Автоматический расчет времени в пути (TTG - Time to Go)
-  - Отображение ETA в местном времени (LT) и в GMT
-  - Настраиваемый шаг скорости для множественных расчетов
+Калькулятор ETA (Estimated Time of Arrival)
+Расчет времени прибытия с учетом расстояния, скорости и временных зон
+Поддержка всех мировых временных зон (UTC-12 до UTC+14)
+Генерация таблицы с различными скоростями и соответствующими ETA
+Автоматический расчет времени в пути (TTG - Time to Go)
+Отображение ETA в местном времени (LT) и в GMT
+Настраиваемый шаг скорости для множественных расчетов
 
-- Калькулятор требуемой скорости
-  - Определение необходимой скорости для прибытия в заданное время
-  - Расчет доступного времени для перехода
-  - Учет временных зон отправления и прибытия
-  - Точный расчет с учетом разницы во времени между портами
+Калькулятор требуемой скорости
+Определение необходимой скорости для прибытия в заданное время
+Расчет доступного времени для перехода
+Учет временных зон отправления и прибытия
+Точный расчет с учетом разницы во времени между портами
 
-- Калькулятор дней между датами
-  - Расчет количества дней между двумя датами
-  - Отображение результата в днях, месяцах и годах
-  - Удобный инструмент для планирования рейсов и контрактов
+Калькулятор дней между датами
+Расчет количества дней между двумя датами
+Отображение результата в днях, месяцах и годах
+Удобный инструмент для планирования рейсов и контрактов
 
-- Калькулятор времени между событиями
-  - Расчет точной разницы между двумя датами и временем
-  - Отображение результата в днях, часах и минутах
-  - Показ общего количества дней, часов и минут
-  - Дополнительное отображение в годах, месяцах и днях
+Калькулятор времени между событиями
+Расчет точной разницы между двумя датами и временем
+Отображение результата в днях, часах и минутах
+Показ общего количества дней, часов и минут
+Дополнительное отображение в годах, месяцах и днях
 
-- Калькулятор расхода топлива (Fuel Consumption)
-  - Расчет ходового времени в сутках и часах по дистанции и скорости
-  - Определение общего расхода топлива главным (ME) и вспомогательным (AE) двигателями
-  - Незаменимый помощник при планировании бункеровки судна
+Калькулятор расхода топлива (Fuel Consumption)
+Расчет ходового времени в сутках и часах по дистанции и скорости
+Определение общего расхода топлива главным (ME) и вспомогательным (AE) двигателями
+Незаменимый помощник при планировании бункеровки судна
 
-- Калькулятор истинного ветра (True Wind)
-  - Расчет истинной скорости и направления ветра на основе курса и скорости судна
-  - Точный учет кажущегося (относительного) ветра и угла набегания от бака
-  - Удобная отметка борта набегания (левый борт "P" / правый борт "S")
+Калькулятор истинного ветра (True Wind)
+Расчет истинной скорости и направления ветра на основе курса и скорости судна
+Точный учет кажущегося (относительного) ветра и угла набегания от бака
+Удобная отметка борта набегания (левый борт "P" / правый борт "S")
 
-- Калькулятор линейной интерполяции (Linear Interpolation)
-  - Моментальный расчет промежуточных значений по двум известным точкам
-  - Идеально подходит для работы с калибровочными, грузовыми и гидростатическими таблицами судна
+Калькулятор линейной интерполяции (Linear Interpolation)
+Моментальный расчет промежуточных значений по двум известным точкам
+Идеально подходит для работы с калибровочными, грузовыми и гидростатическими таблицами судна
 
-- Калькулятор ASTM D4311 (Volume Correction Factor)
-  - Расчет коэффициента коррекции объема (VCF) для асфальта
-  - Коррекция объемных измерений с учетом температуры
-  - Соответствие стандарту ASTM D4311
-  - Поддержка плотности при 15°C (в диапазоне 0.8 - 1.1) и температуры от -25°C до 275°C
+Калькулятор ASTM D4311 (Volume Correction Factor)
+Расчет коэффициента коррекции объема (VCF) для асфальта
+Коррекция объемных измерений с учетом температуры
+Соответствие стандарту ASTM D4311
+Поддержка плотности при 15°C (в диапазоне 0.8 - 1.1) и температуры от -25°C до 275°C
 
-- Калькулятор калибровки UTI
-  - Расчет нулевой коррекции (Zc) для систем UTI
-  - Калибровка на основе показаний сенсора и термометра
-  - Поддержка измерений при холодной и горячей температурах
+Калькулятор калибровки UTI
+Расчет нулевой коррекции (Zc) для систем UTI
+Калибровка на основе показаний сенсора и термометра
+Поддержка измерений при холодной и горячей температурах
 
-- Универсальный Unit Converter (Премиум-раздел)
-  - Преобразование величин для более чем 10 физических категорий (ускорение, площадь, плотность, температура, время, крутящий момент, давление, сила, масса, расход и др.)
-  - Выбранная пользователем единица измерения автоматически закрепляется первой в списке сравнения
-  - Безопасная система моментальной разовой разблокировки через платежный шлюз ЮKassa
+Универсальный Unit Converter (Премиум-раздел)
+Преобразование величин для более чем 10 физических категорий (ускорение, площадь, плотность, температура, время, крутящий момент, давление, сила, масса, расход и др.)
+Выбранная пользователем единица измерения автоматически закрепляется первой в списке сравнения
+Безопасная система моментальной разовой разблокировки через платежный шлюз ЮKassa
 
-- История расчетов
-  - Сохранение до 50 последних расчетов
-  - Полная фильтрация по типу расчетов (ETA, Скорость, Даты, Время, Топливо, Ветер, Интерполяция, ASTM, UTI, Конвертер)
-  - Сортировка по времени (новые/старые)
-  - Возможность удаления отдельных записей (безопасное удаление по уникальным ID)
-  - Детальный просмотр входных данных и результатов
-  - Разворачивающиеся записи для удобного просмотра
+История расчетов
+Сохранение до 50 последних расчетов
+Полная фильтрация по типу расчетов (ETA, Скорость, Даты, Время, Топливо, Ветер, Интерполяция, ASTM, UTI, Конвертер)
+Сортировка по времени (новые/старые)
+Возможность удаления отдельных записей (безопасное удаление по уникальным ID)
+Детальный просмотр входных данных и результатов
+Разворачивающиеся записи для удобного просмотра
 
-- Удобный интерфейс
-  - Адаптивный дизайн для мобильных устройств
-  - Поддержка светлой и темной темы
-  - Автоматическое сохранение введенных данных
-  - Интуитивно понятная навигация с удобным выпадающим Dropdown-меню вместо громоздкой сетки вкладок
-  - Валидация входных данных с понятными сообщениями об ошибках
-  - Автоматическое определение системной темы оформления без мерцания при старте`,
+Удобный интерфейс
+Адаптивный дизайн для мобильных устройств
+Поддержка светлой и темной темы
+Автоматическое сохранение введенных данных
+Интуитивно понятная навигация с удобным выпадающим Dropdown-меню вместо громоздкой сетки вкладок
+Валидация входных данных с понятными сообщениями об ошибках
+Автоматическое определение системной темы оформления без мерцания при старте`,
       },
       locodefinder: {
         description:
           "LOCODE Finder — мобильное приложение для поиска портов по UN/LOCODE. Поиск по коду, названию порта и стране, работает офлайн",
         detail:
           `Поддерживает поиск по коду порта, названию порта и стране. Удобный интерфейс с двумя информационными кнопками: общая информация о приложении и подробное руководство по использованию UN/LOCODE в AIS системах.
-Основные функции:
-- Умный поиск портов по UN/LOCODE
-- Поиск по названию порта и стране
-- Современный интерфейс с темной/светлой темой
-- Информация об использовании в AIS системах
-- Быстрая работа в офлайн режиме`,
+
+Основные функции
+Умный поиск портов по UN/LOCODE
+Поиск по названию порта и стране
+Современный интерфейс с темной/светлой темой
+Информация об использовании в AIS системах
+Быстрая работа в офлайн режиме`,
       },
       converter: {
         description:
@@ -402,20 +403,25 @@ Material Design 3
 
 Ключевые преимущества:
 
-22 Категории измерений: Переводите любые величины от базовых до узкоспециализированных научно-технических показателей.
+22 Категории измерений
+Переводите любые величины от базовых до узкоспециализированных научно-технических показателей.
 
-Расчеты на лету: Результаты рассчитываются мгновенно по мере того, как вы вводите цифры. Больше никаких лишних кнопок «Рассчитать»!
+Расчеты на лету
+Результаты рассчитываются мгновенно по мере того, как вы вводите цифры. Больше никаких лишних кнопок «Рассчитать»!
 
-Адаптивный дизайн: Специальная структура интерфейса подстраивается под размеры экрана вашего смартфона, предотвращая обрезку или наложение даже самых длинных названий на русском языке.
+Адаптивный дизайн
+Специальная структура интерфейса подстраивается под размеры экрана вашего смартфона, предотвращая обрезку или наложение даже самых длинных названий на русском языке.
 
-Интеллектуальная локализация: Полная поддержка русского и английского языков. Приложение автоматически определяет системный язык устройства, а также позволяет мгновенно изменить его вручную с помощью стильной кнопки в заголовке без перезапуска приложения.
+Интеллектуальная локализация
+Полная поддержка русского и английского языков. Приложение автоматически определяет системный язык устройства, а также позволяет мгновенно изменить его вручную с помощью стильной кнопки в заголовке без перезапуска приложения.
 
-Тёмная и Светлая темы: Приложение бережно относится к вашему зрению и автоматически подстраивается под системную тему вашего смартфона.
+Тёмная и Светлая темы
+Приложение бережно относится к вашему зрению и автоматически подстраивается под системную тему вашего смартфона.
 
-Умное юзабилити: Автоматическое сохранение последнего выбранного состояния (категория, направление перевода и введенное значение), удобная кнопка быстрой очистки поля ввода в одно касание и умный автофокус.
+Умное юзабилити
+Автоматическое сохранение последнего выбранного состояния (категория, направление перевода и введенное значение), удобная кнопка быстрой очистки поля ввода в одно касание и умный автофокус.
 
-Полный список поддерживаемых категорий:
-
+Полный список поддерживаемых категорий
 Длина и Расстояние: Метры, километры, дециметры, сантиметры, миллиметры, микрометры, нанометры, мили, ярды, футы, дюймы, морские мили, парсеки и световые годы.
 Масса и Вес: Килограммы, граммы, миллиграммы, микрограммы, тонны, фунты, унции, караты, стоуны и граны.
 Площадь: Квадратные метры, километры, сантиметры, миллиметры, мили, ярды, футы, дюймы, гектары и акры.
@@ -657,42 +663,42 @@ After activation, open the app offline. When an internet connection is available
           "IMPA Finder — app for searching and managing products from the IMPA catalog. 50,000+ items, smart search, order cart and Excel export",
         detail:
           `Attention: After the free trial period, the app cannot be used without payment!
-Full IMPA catalog
 
+Full IMPA catalog
 More than 50,000 marine supply items with IMPA codes
 Hierarchical structure: sections → categories → subcategories
 Detailed information on each item, with images
 
-Smart search:
+Smart search
 Search by IMPA code (from 2 digits)
 Search by description, category, or any text field
 Automatic word reordering when there are no results
 Instant results as you type
 Search history
 
-Order cart:
+Order cart
 Add items with one tap
 Quantity control (+/-)
 Comments on line items
 Cart saved between sessions
 
-Data export:
+Data export
 Export the cart to Excel (.xlsx)
 Export to CSV
 Automatic column formatting
 Save to the Downloads folder
 
-Image viewing:
+Image viewing
 Quality product photos
 Full-screen view with zoom
 Swipe between products
 
-Adaptive themes:
+Adaptive themes
 Light theme
 Dark theme
 AMOLED black theme (saves battery)
 
-Convenient interface:
+Convenient interface
 Material Design 3
 Infinite scroll without pagination
 Card layout for products
@@ -706,43 +712,43 @@ Works completely offline`,
 
 Main features of the app:
 
-Navigation through the SIRE 2.0 structure:
+Navigation through the SIRE 2.0 structure
 Hierarchical navigation by chapters, subchapters, and questions. Full access to 12 SIRE 2.0 chapters, 74 subchapters, and more than 410 questions from the library. A convenient navigation system with breadcrumbs to track your location, the ability to view all questions in a chapter, and expandable sections.
 
-Powerful search:
+Powerful search
 Full-text search across all chapters, subchapters, and questions. Search history keeps the last 20 queries and gives quick access to them. Instant results with match highlighting, and filtering by category and priority.
 
-Favorites:
+Favorites
 Add questions to favorites with one tap. The Favorites section gives quick access to important questions, with search and filtering by category. List management: add, remove, and clear all favorite questions.
 
-Notes:
+Notes
 Add personal notes to any question, and edit and view them right in the app. Delete a note with one tap. Export questions with notes to Excel, and search those notes for quick access.
 
-Rank filter (Tagged Rank Filter):
+Rank filter (Tagged Rank Filter)
 Filter questions by rank, such as Chief Engineer, Master, and others, with multiple selection. Additional filtering by chapter, subsection type, category, and priority. Export the filtered questions to Excel, keeping the filter state.
 
-Inspections database (Inspections Base):
+Inspections database (Inspections Base)
 A database of real inspections with observation records. View detailed information, with filtering by inspecting company, port, risk level, and category. Text search across the database, and export of the filtered data to Excel/PDF.
 
-Observations screen:
+Observations screen
 View the observations for a specific question. The details of each observation include the inspecting company, port, risk level, category, the subject and nature of the observation, plus cause analysis and corrective actions. Export a question's observations to Excel/PDF, and open them from the question card.
 
-Export to Excel/PDF:
+Export to Excel/PDF
 Export all questions, favorites, questions with notes, or filtered data to Excel/PDF. Automatic file formatting includes colored headers, column widths, text wrapping, and borders. The export contains the full question information, including the English and Russian text, category, chapter, tags, ranks, and the user's notes.
 
-Bilingual support:
+Bilingual support
 Switch the language on a question card, showing the Russian translation for the selected question.
 
-Statistics and analytics:
+Statistics and analytics
 Database statistics: the total number of questions, chapters, subchapters, and inspection records. Analysis of how inspections are distributed by risk level and category, with percentages.
 
-Modern interface:
+Modern interface
 An interface in the Material Design 3 style, with animations and smooth transitions. An adaptive layout for different screen sizes, dark theme support, and color coding of priorities. A card interface with a scroll-to-top button and elements that hide automatically to improve the experience.
 
-Backup system:
+Backup system
 Create and restore backups of favorites and notes as CSV.
 
-Additional features:
+Additional features
 An About screen with a description, statistics, and contact information. Copy question text, keep state when navigating, restore the scroll position, and clear data. Works offline, without an internet connection.
 
 The app is indispensable for preparing for inspections, studying the SIRE 2.0 requirements, and working with inspection databases.
@@ -757,88 +763,89 @@ The app is in English.`,
 
 Main features:
 
-- ETA calculator (Estimated Time of Arrival)
-  - Arrival time from distance, speed, and time zones
-  - Support for every world time zone (UTC-12 to UTC+14)
-  - A table of different speeds and the matching ETAs
-  - Automatic time-to-go (TTG — Time to Go)
-  - ETA in local time (LT) and in GMT
-  - An adjustable speed step for multiple calculations
+ETA calculator (Estimated Time of Arrival)
+Arrival time from distance, speed, and time zones
+Support for every world time zone (UTC-12 to UTC+14)
+A table of different speeds and the matching ETAs
+Automatic time-to-go (TTG — Time to Go)
+ETA in local time (LT) and in GMT
+An adjustable speed step for multiple calculations
 
-- Required speed calculator
-  - The speed needed to arrive at a set time
-  - The time available for the passage
-  - Departure and arrival time zones
-  - A precise calculation that includes the time difference between ports
+Required speed calculator
+The speed needed to arrive at a set time
+The time available for the passage
+Departure and arrival time zones
+A precise calculation that includes the time difference between ports
 
-- Days between dates calculator
-  - The number of days between two dates
-  - The result in days, months, and years
-  - A practical tool for planning voyages and contracts
+Days between dates calculator
+The number of days between two dates
+The result in days, months, and years
+A practical tool for planning voyages and contracts
 
-- Time between events calculator
-  - The exact difference between two dates and times
-  - The result in days, hours, and minutes
-  - The total number of days, hours, and minutes
-  - An additional display in years, months, and days
+Time between events calculator
+The exact difference between two dates and times
+The result in days, hours, and minutes
+The total number of days, hours, and minutes
+An additional display in years, months, and days
 
-- Fuel consumption calculator (Fuel Consumption)
-  - Steaming time in days and hours from distance and speed
-  - Total fuel used by the main engine (ME) and the auxiliary engine (AE)
-  - A practical aid when planning bunkering
+Fuel consumption calculator (Fuel Consumption)
+Steaming time in days and hours from distance and speed
+Total fuel used by the main engine (ME) and the auxiliary engine (AE)
+A practical aid when planning bunkering
 
-- True wind calculator (True Wind)
-  - True wind speed and direction from the ship's course and speed
-  - Accurate allowance for apparent (relative) wind and the angle off the bow
-  - A mark for the side the wind is on (port "P" / starboard "S")
+True wind calculator (True Wind)
+True wind speed and direction from the ship's course and speed
+Accurate allowance for apparent (relative) wind and the angle off the bow
+A mark for the side the wind is on (port "P" / starboard "S")
 
-- Linear interpolation calculator (Linear Interpolation)
-  - An immediate intermediate value from two known points
-  - Suited to calibration, cargo, and hydrostatic tables
+Linear interpolation calculator (Linear Interpolation)
+An immediate intermediate value from two known points
+Suited to calibration, cargo, and hydrostatic tables
 
-- ASTM D4311 calculator (Volume Correction Factor)
-  - The volume correction factor (VCF) for asphalt
-  - Volume readings corrected for temperature
-  - Conforms to ASTM D4311
-  - Density at 15°C (range 0.8–1.1) and temperature from -25°C to 275°C
+ASTM D4311 calculator (Volume Correction Factor)
+The volume correction factor (VCF) for asphalt
+Volume readings corrected for temperature
+Conforms to ASTM D4311
+Density at 15°C (range 0.8–1.1) and temperature from -25°C to 275°C
 
-- UTI calibration calculator
-  - Zero correction (Zc) for UTI systems
-  - Calibration from the sensor and thermometer readings
-  - Measurements at cold and hot temperatures
+UTI calibration calculator
+Zero correction (Zc) for UTI systems
+Calibration from the sensor and thermometer readings
+Measurements at cold and hot temperatures
 
-- Universal Unit Converter (Premium section)
-  - Conversion for more than 10 physical categories (acceleration, area, density, temperature, time, torque, pressure, force, mass, flow rate, and others)
-  - The unit you select is pinned first in the comparison list
-  - A secure instant one-time unlock through the YooKassa payment gateway
+Universal Unit Converter (Premium section)
+Conversion for more than 10 physical categories (acceleration, area, density, temperature, time, torque, pressure, force, mass, flow rate, and others)
+The unit you select is pinned first in the comparison list
+A secure instant one-time unlock through the YooKassa payment gateway
 
-- Calculation history
-  - Up to 50 recent calculations are saved
-  - Filtering by calculation type (ETA, Speed, Dates, Time, Fuel, Wind, Interpolation, ASTM, UTI, Converter)
-  - Sorting by time (newer/older)
-  - Individual records can be deleted (safe deletion by unique ID)
-  - A detailed view of the inputs and the results
-  - Expandable records for easier reading
+Calculation history
+Up to 50 recent calculations are saved
+Filtering by calculation type (ETA, Speed, Dates, Time, Fuel, Wind, Interpolation, ASTM, UTI, Converter)
+Sorting by time (newer/older)
+Individual records can be deleted (safe deletion by unique ID)
+A detailed view of the inputs and the results
+Expandable records for easier reading
 
-- Convenient interface
-  - An adaptive layout for phones
-  - Light and dark themes
-  - Entered data is saved automatically
-  - Navigation through a dropdown menu instead of a large tab grid
-  - Input validation with clear error messages
-  - The system theme is detected automatically, with no flicker on startup`,
+Convenient interface
+An adaptive layout for phones
+Light and dark themes
+Entered data is saved automatically
+Navigation through a dropdown menu instead of a large tab grid
+Input validation with clear error messages
+The system theme is detected automatically, with no flicker on startup`,
       },
       locodefinder: {
         description:
           "LOCODE Finder — mobile app for port search by UN/LOCODE. Search by code, port name and country, works offline",
         detail:
           `Supports search by port code, port name, and country. A convenient interface with two information buttons: general information about the app, and a detailed guide to using UN/LOCODE in AIS systems.
-Main features:
-- Smart port search by UN/LOCODE
-- Search by port name and country
-- A modern interface with a dark/light theme
-- Information on use in AIS systems
-- Fast offline operation`,
+
+Main features
+Smart port search by UN/LOCODE
+Search by port name and country
+A modern interface with a dark/light theme
+Information on use in AIS systems
+Fast offline operation`,
       },
       converter: {
         description:
@@ -850,20 +857,25 @@ Forget complicated formulas and long searches online for the right coefficient. 
 
 Key advantages:
 
-22 measurement categories: Convert any quantity, from the basics to specialized scientific and technical values.
+22 measurement categories
+Convert any quantity, from the basics to specialized scientific and technical values.
 
-Live calculation: Results update instantly as you type the numbers. There is no extra Calculate button.
+Live calculation
+Results update instantly as you type the numbers. There is no extra Calculate button.
 
-Adaptive design: The layout adjusts to your phone's screen so that even the longest names in Russian are not cut off or overlapping.
+Adaptive design
+The layout adjusts to your phone's screen so that even the longest names in Russian are not cut off or overlapping.
 
-Smart localization: Full Russian and English support. The app detects the device language and can also be switched instantly with a button in the header, without a restart.
+Smart localization
+Full Russian and English support. The app detects the device language and can also be switched instantly with a button in the header, without a restart.
 
-Dark and light themes: The app is easy on the eyes and automatically follows your phone's system theme.
+Dark and light themes
+The app is easy on the eyes and automatically follows your phone's system theme.
 
-Smart usability: The last state is saved automatically (category, conversion direction, and the value you entered), with a one-tap clear button and smart autofocus.
+Smart usability
+The last state is saved automatically (category, conversion direction, and the value you entered), with a one-tap clear button and smart autofocus.
 
-Full list of supported categories:
-
+Full list of supported categories
 Length and distance: Meters, kilometers, decimeters, centimeters, millimeters, micrometers, nanometers, miles, yards, feet, inches, nautical miles, parsecs, and light-years.
 Mass and weight: Kilograms, grams, milligrams, micrograms, tonnes, pounds, ounces, carats, stones, and grains.
 Area: Square meters, kilometers, centimeters, millimeters, miles, yards, feet, inches, hectares, and acres.

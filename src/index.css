@@ -434,19 +434,16 @@ body {
 }
 
 .marquee-track-left {
-  animation: marquee-left 176s linear infinite;
+  animation: marquee-left var(--marquee-duration, 176s) linear infinite;
 }
 
 .marquee-track-right {
-  animation: marquee-right 176s linear infinite;
+  animation: marquee-right var(--marquee-duration, 176s) linear infinite;
 }
 
-.marquee-track-landscape.marquee-track-left {
-  animation-duration: 224s;
-}
-
+.marquee-track-landscape.marquee-track-left,
 .marquee-track-landscape.marquee-track-right {
-  animation-duration: 224s;
+  animation-duration: var(--marquee-duration, 224s);
 }
 
 .marquee-track-paused {

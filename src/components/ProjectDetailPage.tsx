@@ -4,6 +4,7 @@ import { ANDROID_APPS, RUSTORE_ICON, type Project } from "../data";
 import { useLanguage, useProjectDetail } from "../i18n/LanguageContext";
 import { ImageMarquee } from "./ImageMarquee";
 import { LanguageToggle } from "./LanguageToggle";
+import { TelegramIcon } from "./TelegramSection";
 
 function assetUrl(src: string) {
   if (/^(?:[a-z][a-z\d+.-]*:|\/)/i.test(src)) return src;
@@ -14,7 +15,15 @@ function isSupportLine(line: string) {
   return /NAV ASSISTANT|SEA APPS|Поддержка и ссылки|Get support and explore other projects/i.test(line);
 }
 
-function parseFeatureDetail(detail: string) {
+function cleanMarker(line: string) {
+  return line.replace(/^[-–—•*]\s+/, "").trim();
+}
+
+type DetailNode =
+  | { type: "paragraph"; text: string }
+  | { type: "section"; title: string; items: string[] };
+
+function parseFeatureDetail(detail: string): DetailNode[] {
   const blocks = detail
     .trim()
     .split(/\n{2,}/)
@@ -26,40 +35,59 @@ function parseFeatureDetail(detail: string) {
     )
     .filter((lines) => lines.length > 0);
 
-  const [introLines, ...sectionBlocks] = blocks;
-  return {
-    intro: (introLines ?? []).join(" "),
-    sections: sectionBlocks.map((lines) => ({
-      title: lines[0],
-      items: lines.slice(1),
-    })),
-  };
+  const nodes: DetailNode[] = [];
+
+  blocks.forEach((lines, index) => {
+    const isSection = index > 0 && lines.length >= 2;
+    if (!isSection) {
+      for (const line of lines) {
+        nodes.push({ type: "paragraph", text: line });
+      }
+      return;
+    }
+
+    const title = cleanMarker(lines[0]).replace(/:\s*$/, "");
+    const items = lines.slice(1).map(cleanMarker).filter((item) => item.length > 0);
+    if (!title) return;
+    nodes.push({ type: "section", title, items });
+  });
+
+  return nodes;
 }
 
-function NaviProDetail({ detail }: { detail: string }) {
-  const { intro, sections } = parseFeatureDetail(detail);
+function FeatureDetail({ detail }: { detail: string }) {
+  const nodes = parseFeatureDetail(detail);
 
   return (
     <div className="mt-6 sm:mt-8 text-left">
-      {intro ? (
-        <p className="text-sm sm:text-base text-white/70 leading-relaxed">{intro}</p>
-      ) : null}
-      {sections.map((section) => (
-        <section key={section.title} className="mt-6">
-          <h2 className="text-base sm:text-lg font-semibold tracking-tight text-white">
-            {section.title}
-          </h2>
-          {section.items.length > 0 ? (
-            <ul className="mt-2 list-disc space-y-1.5 pl-5 marker:text-white/55">
-              {section.items.map((item) => (
-                <li key={item} className="text-sm sm:text-base text-white/70 leading-relaxed pl-1">
-                  {item}
-                </li>
-              ))}
-            </ul>
-          ) : null}
-        </section>
-      ))}
+      {nodes.map((node, index) =>
+        node.type === "paragraph" ? (
+          <p
+            key={index}
+            className="text-sm sm:text-base text-white/70 leading-relaxed mt-4 first:mt-0"
+          >
+            {node.text}
+          </p>
+        ) : (
+          <section key={index} className="mt-6">
+            <h2 className="text-base sm:text-lg font-semibold tracking-tight text-white">
+              {node.title}
+            </h2>
+            {node.items.length > 0 ? (
+              <ul className="mt-2 list-disc space-y-1.5 pl-5 marker:text-white/55">
+                {node.items.map((item, itemIndex) => (
+                  <li
+                    key={itemIndex}
+                    className="text-sm sm:text-base text-white/70 leading-relaxed pl-1"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </section>
+        ),
+      )}
     </div>
   );
 }
@@ -106,8 +134,9 @@ function ProjectDetail({ project }: { project: Project }) {
                 href={project.downloadUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center gap-1.5 text-[10px] sm:text-xs uppercase tracking-widest text-white/70 hover:text-orange-400 transition-colors border-b border-white/20 pb-1 hover:border-current"
+                className="mt-6 inline-flex items-center gap-1.5 text-[10px] sm:text-xs uppercase tracking-widest text-white/70 hover:text-sky-400 transition-colors border-b border-white/20 pb-1 hover:border-current"
               >
+                <TelegramIcon className="w-4 h-4 shrink-0" />
                 {t.apps.downloadTelegram}
                 <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
               </a>
@@ -128,13 +157,7 @@ function ProjectDetail({ project }: { project: Project }) {
           </div>
         </div>
 
-        {detail && project.id === "navipro" ? (
-          <NaviProDetail detail={detail} />
-        ) : detail ? (
-          <p className="text-sm sm:text-base text-white/70 leading-relaxed mt-6 sm:mt-8 whitespace-pre-wrap text-left">
-            {detail}
-          </p>
-        ) : null}
+        {detail ? <FeatureDetail detail={detail} /> : null}
 
         {screenshots.length > 0 && (
           <div className="mt-8 sm:mt-10">

@@ -5,6 +5,7 @@ import { ANDROID_APPS, Project, RUSTORE_ICON, projectPath } from "../data";
 import { useLanguage, useProjectDescription } from "../i18n/LanguageContext";
 import { AppExpandedPanel } from "./AppExpandedPanel";
 import { MobileSectionSpoiler } from "./MobileSectionSpoiler";
+import { TelegramIcon } from "./TelegramSection";
 
 const linkHoverColors = [
   "hover:text-orange-500",
@@ -61,8 +62,9 @@ function AppCard({ project, index }: { project: Project; index: number }) {
           href={project.downloadUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className={`inline-flex items-center gap-1.5 text-[10px] sm:text-xs uppercase tracking-widest text-white/70 ${linkHover} transition-colors border-b border-white/20 pb-1 hover:border-current`}
+          className="inline-flex items-center gap-1.5 text-[10px] sm:text-xs uppercase tracking-widest text-white/70 hover:text-sky-400 transition-colors border-b border-white/20 pb-1 hover:border-current"
         >
+          <TelegramIcon className="w-4 h-4 shrink-0" />
           {t.apps.downloadTelegram}
           <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
         </a>

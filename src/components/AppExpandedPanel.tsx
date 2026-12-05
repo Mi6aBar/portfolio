@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Project, RUSTORE_ICON, projectPath } from "../data";
 import { useLanguage, useProjectDescription } from "../i18n/LanguageContext";
 import { ImageMarquee } from "./ImageMarquee";
+import { TelegramIcon } from "./TelegramSection";
 
 interface AppExpandedPanelProps {
   project: Project;
@@ -76,8 +77,9 @@ export function AppExpandedPanel({
                   href={project.downloadUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] uppercase tracking-widest text-white/70 ${linkHover} transition-colors border-b border-white/20 pb-0.5 hover:border-current`}
+                  className="inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] uppercase tracking-widest text-white/70 hover:text-sky-400 transition-colors border-b border-white/20 pb-0.5 hover:border-current"
                 >
+                  <TelegramIcon className="w-4 h-4 shrink-0" />
                   <span>{t.apps.downloadTelegram}</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>

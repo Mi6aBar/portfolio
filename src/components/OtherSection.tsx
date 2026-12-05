@@ -44,7 +44,7 @@ export function OtherSection() {
             </span>
           }
         >
-          <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,320px)_1fr] gap-3 sm:gap-4 lg:gap-8 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,320px)_1fr] gap-3 sm:gap-4 lg:gap-8 items-start max-md:pb-28">
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}

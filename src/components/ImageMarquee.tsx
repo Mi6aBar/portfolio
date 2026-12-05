@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
 import { AnimatePresence } from "motion/react";
 import type { ImageAspect } from "../data";
 import { ScreenshotLightbox } from "./ScreenshotLightbox";
@@ -77,6 +77,14 @@ export function ImageMarquee({
     .filter(Boolean)
     .join(" ");
 
+  // A fixed duration scrolls a longer strip faster. Match the pace of a 4-image track.
+  const referenceCount = 4;
+  const baseDuration = isLandscapeTrack ? 224 : 176;
+  const marqueeDuration =
+    images.length > referenceCount
+      ? (baseDuration * images.length) / referenceCount
+      : null;
+
   const openLightbox = (imageIndex: number) => {
     setLightboxIndex(imageIndex);
   };
@@ -100,7 +108,14 @@ export function ImageMarquee({
         <div className="pointer-events-none absolute inset-y-0 left-0 w-6 sm:w-10 bg-gradient-to-r from-[#0F0F0F] to-transparent z-10" />
         <div className="pointer-events-none absolute inset-y-0 right-0 w-6 sm:w-10 bg-gradient-to-l from-[#0F0F0F] to-transparent z-10" />
 
-        <div className={trackClass}>
+        <div
+          className={trackClass}
+          style={
+            marqueeDuration
+              ? ({ "--marquee-duration": `${marqueeDuration}s` } as CSSProperties)
+              : undefined
+          }
+        >
           {marqueeImages.map((src, idx) => {
             const rotationClass = rotations[(idx + index) % rotations.length];
             const imageIndex = idx % images.length;
