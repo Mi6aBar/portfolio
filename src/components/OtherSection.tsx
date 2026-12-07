@@ -10,7 +10,7 @@ export function OtherSection() {
   return (
     <section
       id="music"
-      className="max-md:pt-0 max-md:pb-32 md:py-8 px-4 sm:px-6 w-full bg-[#0F0F0F] md:border-t md:border-white/5 md:bg-gradient-to-b md:from-transparent md:to-white/[0.02] scroll-mt-11"
+      className="max-md:pt-0 max-md:pb-16 md:py-8 px-4 sm:px-6 w-full bg-[#0F0F0F] md:border-t md:border-white/5 md:bg-gradient-to-b md:from-transparent md:to-white/[0.02] scroll-mt-11"
     >
       <div className="max-w-7xl mx-auto">
         <MobileSectionSpoiler
