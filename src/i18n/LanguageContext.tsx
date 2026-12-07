@@ -40,7 +40,11 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = locale;
-    document.title = translations[locale].meta.title;
+    // Detail pages set their own tab title and restore the home title on leave.
+    const onProjectPage = /^\/p\/[^/]+\/?$/.test(window.location.pathname);
+    if (!onProjectPage) {
+      document.title = translations[locale].meta.title;
+    }
 
     const description = document.querySelector('meta[name="description"]');
     if (description) {

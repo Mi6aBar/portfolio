@@ -1,7 +1,9 @@
+import { useEffect } from "react";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { ANDROID_APPS, RUSTORE_ICON, type Project } from "../data";
 import { useLanguage, useProjectDetail } from "../i18n/LanguageContext";
+import { translations } from "../i18n/translations";
 import { ImageMarquee } from "./ImageMarquee";
 import { LanguageToggle } from "./LanguageToggle";
 import { TelegramIcon } from "./TelegramSection";
@@ -186,7 +188,16 @@ function ProjectDetail({ project }: { project: Project }) {
 
 export function ProjectDetailPage() {
   const { projectId } = useParams();
+  const { locale } = useLanguage();
   const project = ANDROID_APPS.find((item) => item.id === projectId);
+
+  useEffect(() => {
+    if (!project) return;
+    document.title = `${project.title} — mishabar`;
+    return () => {
+      document.title = translations[locale].meta.title;
+    };
+  }, [project, locale]);
 
   if (!project) {
     return <Navigate to="/" replace />;
