@@ -18,6 +18,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: var(--head-h, 0px);
+  overflow-anchor: none;
 }
 html:has(body.head-away) { scroll-padding-top: 0; }
 button, a, label, summary {
@@ -38,7 +39,6 @@ body {
   padding-top: var(--head-h, 0px);
   overflow-anchor: none;
 }
-body.head-ready { transition: padding-top .25s ease; }
 body.head-away { padding-top: 0; }
 header {
   position: fixed;
@@ -777,10 +777,54 @@ html.test-run .head-theme {
 html.test-run .head-theme svg { width: 12px; height: 12px; }
 html.test-run main { padding-top: 10px; }
 @media (max-width: 640px) {
+  html.test-run header .wrap { padding: 4px 6px; }
+  html.test-run .topbar {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 4px;
+  }
+  html.test-run .head-text {
+    flex: 1 1 0;
+    width: auto;
+    max-width: 100%;
+    min-width: 0;
+  }
   html.test-run .back-full { display: none; }
   html.test-run .back-mini { display: inline; }
   html.test-run .backline { flex: 0 0 auto; overflow: visible; }
-  html.test-run .back { overflow: visible; }
-  html.test-run h1 { flex: 0 1 auto; }
+  html.test-run .back {
+    display: block;
+    min-height: 0;
+    overflow: visible;
+  }
+  html.test-run h1 { flex: 0 1 auto; font-size: .84rem; }
   html.test-run .sub { flex: 1 1 0px; }
+  html.test-run .head-actions {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: none;
+    flex-wrap: nowrap;
+    gap: 3px;
+  }
+  html.test-run .head-fav,
+  html.test-run button.head-fav {
+    flex: 0 0 auto;
+    min-height: 26px;
+    height: auto;
+    padding: 3px 6px;
+    font-size: .72rem;
+    line-height: 1.2;
+  }
+  html.test-run .head-theme {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    max-width: 18px;
+    min-height: 18px;
+    max-height: 18px;
+  }
+  html.test-run .head-theme svg { width: 11px; height: 11px; }
+  html.test-run main { padding-top: 8px; }
 }
