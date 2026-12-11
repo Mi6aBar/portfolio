@@ -30,8 +30,16 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>mishabar — портфолио</title>
-    <script type="module" crossorigin src="/assets/index-CjVT3C_G.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CTEXuk6N.css">
+    <script>
+      (function () {
+        var path = location.pathname;
+        if (path === "/delta" || path === "/delta/") {
+          location.replace("/delta/index.html" + location.search + location.hash);
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-BCqnJUEp.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BSOEkPgM.css">
   </head>
   <body>
     <div id="root"></div>
