@@ -102,7 +102,7 @@ export const ANDROID_APPS: Project[] = [
     title: "Navi Pro",
     platform: "android",
     link: "",
-    downloadUrl: "https://t.me/sea_apks/496",
+    downloadUrl: "https://t.me/sea_apks/495",
     iconUrl: "./icons/apps/navi-pro.png",
     images: [
       "./images/screenshots/navi-pro/01.jpg",
@@ -173,6 +173,15 @@ export const ANDROID_APPS: Project[] = [
       "./images/screenshots/locodefinder/03.jpg",
       "./images/screenshots/locodefinder/04.jpg",
     ],
+  },
+  {
+    id: "music_voice",
+    title: "Music Voice",
+    platform: "android",
+    link: "",
+    downloadUrl: "https://t.me/sea_apks/497",
+    iconUrl: "./icons/apps/music-voice.png",
+    images: [],
   },
   {
     id: "converter",
