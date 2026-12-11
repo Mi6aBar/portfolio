@@ -77,35 +77,37 @@ header {
 .head-text { min-width: 0; flex: 1; }
 h1 { margin: 0; font-size: 1.12rem; font-weight: 650; letter-spacing: .01em; line-height: 1.2; }
 h1 a { color: inherit; text-decoration: none; }
-.sub { margin: 0; color: #c5d4e4; font-size: .82rem; line-height: 1.25; }
+.sub { margin: 0; color: #f4f8fc; font-size: .95rem; font-weight: 650; line-height: 1.25; }
 .backline { margin: 0 0 2px; line-height: 1.2; }
 .back { color: #c5d4e4; text-decoration: none; font-size: .82rem; }
 .back:hover { color: #fff; }
 .head-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px; flex: 0 0 auto; }
-.head-fav {
+.head-fav,
+button.head-fav {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
   flex: 0 0 auto;
+  height: 32px;
+  margin: 0;
   border: 1px solid rgba(255,255,255,.55);
   color: #fff;
   background: rgba(255,255,255,.1);
   text-decoration: none;
   border-radius: 999px;
-  padding: 5px 11px;
+  padding: 0 11px;
   font-family: inherit;
   font-size: .84rem;
   font-weight: 650;
-  line-height: 1.25;
+  line-height: 1;
   white-space: nowrap;
+  cursor: pointer;
+  vertical-align: middle;
 }
 .head-fav:hover, .head-fav.on, .head-fav.off { background: #fff; color: var(--navy); border-color: #fff; }
-button.head-fav {
-  font-family: inherit;
-  font-size: .84rem;
-  font-weight: 650;
-  line-height: 1.25;
-  padding: 5px 11px;
-  border-radius: 999px;
-  cursor: pointer;
-}
 .head-theme {
   flex: 0 0 auto;
   width: 24px;
@@ -300,12 +302,13 @@ body.no-img .shot-wrap.pic { display: none; }
 main { max-width: 920px; margin: 0 auto; padding: 18px 18px 48px; }
 .status { color: var(--muted); font-size: .92rem; margin: 0 0 14px; }
 .group-title {
-  margin: 18px 0 8px;
-  font-size: .78rem;
+  margin: 4px 0 12px;
+  font-size: 1.2rem;
   font-weight: 700;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: #7b8794;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.3;
+  color: var(--navy);
 }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
 .dcard {
@@ -491,15 +494,11 @@ mark { background: var(--mark); color: inherit; padding: 0 2px; border-radius: 3
   button.head-fav {
     flex: 0 1 auto;
     min-width: 0;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    height: 40px;
     min-height: 40px;
-    padding: 8px;
-    font-family: inherit;
+    padding: 0 10px;
     font-size: .84rem;
-    font-weight: 650;
-    line-height: 1.25;
+    line-height: 1;
     overflow: hidden;
   }
   .search {
@@ -637,8 +636,8 @@ html[data-theme="dark"] .hint,
 html[data-theme="dark"] .status,
 html[data-theme="dark"] .note,
 html[data-theme="dark"] .note summary,
-html[data-theme="dark"] .group-title,
 html[data-theme="dark"] .empty { color: var(--muted); }
+html[data-theme="dark"] .group-title { color: var(--ink); }
 html[data-theme="dark"] .meta b { color: var(--navy-2); }
 html[data-theme="dark"] .answers li.ok {
   color: #8af0c0;
@@ -721,6 +720,8 @@ html.test-run .sub {
   flex: 1 1 auto;
   min-width: 0;
   margin: 0;
+  font-size: .82rem;
+  font-weight: 500;
   line-height: 1.2;
   white-space: nowrap;
   overflow: hidden;
@@ -743,13 +744,12 @@ html.test-run .head-fav,
 html.test-run button.head-fav {
   flex: 0 0 auto;
   min-width: 0;
+  height: 28px;
   min-height: 28px;
-  height: auto;
-  padding: 4px 7px;
-  font-family: inherit;
+  padding: 0 7px;
   font-size: .74rem;
   font-weight: 650;
-  line-height: 1.2;
+  line-height: 1;
   white-space: nowrap;
 }
 html.test-run .head-theme {
@@ -798,11 +798,11 @@ html.test-run main { padding-top: 10px; }
   html.test-run .head-fav,
   html.test-run button.head-fav {
     flex: 0 0 auto;
+    height: 26px;
     min-height: 26px;
-    height: auto;
-    padding: 3px 6px;
+    padding: 0 6px;
     font-size: .72rem;
-    line-height: 1.2;
+    line-height: 1;
   }
   html.test-run .head-theme {
     flex: 0 0 18px;
