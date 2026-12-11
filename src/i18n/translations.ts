@@ -445,22 +445,7 @@ SIRE 2.0 — это профессиональное мобильное прил
 
 Разрешения
 Микрофон, уведомления, Bluetooth-гарнитура и доступ к уведомлениям
-Доступ к уведомлениям нужен только чтобы Android отдал чужие медиа-сессии, сами уведомления не читаются
-
-Скачать пока в Телеграм
-all in (arm64, armeabi-v7a, x86_64)
-arm64
-armeabi-v7a
-x86_64
-
-Справка
-arm64 (arm64-v8a) — современный 64-битный стандарт для почти всех актуальных смартфонов
-armeabi-v7a — старый 32-битный формат для слабых и устаревших мобильных устройств
-x86_64 — 64-битная архитектура для обычных компьютеров, серверов и эмуляторов на базе Intel и AMD
-
-Приложение бесплатное.
-
-Видео с настройкой в комментариях, если у вас что-то пошло не так.`,
+Доступ к уведомлениям нужен только чтобы Android отдал чужие медиа-сессии, сами уведомления не читаются`,
       },
       converter: {
         description:
@@ -966,22 +951,7 @@ Dark monochrome theme
 
 Permissions
 Microphone, notifications, Bluetooth headset and notification access
-Notification access is only needed so Android hands over other apps' media sessions; the notifications themselves are never read
-
-Download on Telegram for now
-all in (arm64, armeabi-v7a, x86_64)
-arm64
-armeabi-v7a
-x86_64
-
-For reference
-arm64 (arm64-v8a) is the modern 64-bit standard used by nearly every current smartphone
-armeabi-v7a is the old 32-bit format for low-end and outdated phones
-x86_64 is the 64-bit architecture for regular computers, servers, and emulators on Intel and AMD
-
-The app is free.
-
-A setup video is in the comments if something does not work.`,
+Notification access is only needed so Android hands over other apps' media sessions; the notifications themselves are never read`,
       },
       converter: {
         description:

@@ -181,7 +181,11 @@ export const ANDROID_APPS: Project[] = [
     link: "",
     downloadUrl: "https://t.me/sea_apks/497",
     iconUrl: "./icons/apps/music-voice.png",
-    images: [],
+    images: [
+      "./images/screenshots/music-voice/01.jpg",
+      "./images/screenshots/music-voice/02.jpg",
+      "./images/screenshots/music-voice/03.jpg",
+    ],
   },
   {
     id: "converter",
