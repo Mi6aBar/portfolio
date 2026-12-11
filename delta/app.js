@@ -345,6 +345,13 @@ applyTheme();
   if (!header || !toTop) return;
   let lastY = window.scrollY || 0;
   let away = false;
+  function syncHeadHeight() {
+    document.documentElement.style.setProperty("--head-h", header.offsetHeight + "px");
+  }
+  window.syncHeadHeight = syncHeadHeight;
+  syncHeadHeight();
+  if (window.ResizeObserver) new ResizeObserver(syncHeadHeight).observe(header);
+  window.addEventListener("resize", syncHeadHeight);
   function onScroll() {
     const y = window.scrollY || document.documentElement.scrollTop || 0;
     if (y < 8) {
@@ -358,6 +365,7 @@ applyTheme();
       }
     }
     header.classList.toggle("head-away", away);
+    document.body.classList.toggle("head-away", away);
     const showTop = y > header.offsetHeight;
     toTop.classList.toggle("on", showTop);
     toTop.setAttribute("aria-hidden", showTop ? "false" : "true");
@@ -366,6 +374,7 @@ applyTheme();
   toTop.addEventListener("click", () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
+  document.body.classList.add("head-ready");
   onScroll();
 })();
 
@@ -662,7 +671,9 @@ function startDelta(id) {
   function showRun() {
     input.hidden = true;
     back.href = home + "&mode=test";
-    back.textContent = "← К настройке теста";
+    back.innerHTML = '<span class="back-full">← К настройке теста</span><span class="back-mini">←</span>';
+    back.title = "К настройке теста";
+    back.setAttribute("aria-label", "К настройке теста");
     document.getElementById("subtitle").textContent = "Пробный тест";
     const state = loadTest();
     if (!state || state.deltaId !== id || !state.ids || !state.ids.length) {
@@ -825,10 +836,12 @@ function startDelta(id) {
     setHeadLink("head-hist", home + "&mode=history", "История", historyFor(id).length, mode === "history");
   }
   function render() {
+    document.documentElement.classList.toggle("test-run", mode === "run");
     paintDeltaFav();
     if (part && !mode) showPart();
     else if (screens[mode]) screens[mode]();
     else showMenu();
+    if (window.syncHeadHeight) window.syncHeadHeight();
   }
   window.paintHeadFav = paintDeltaFav;
   window.afterFav = (mode === "fav") ? render : null;
