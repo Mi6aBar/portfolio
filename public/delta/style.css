@@ -201,6 +201,7 @@ body.no-img .shot-wrap.pic { display: none; }
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 12px 14px;
+  margin: 0 0 8px;
   font: inherit;
   color: var(--navy);
   text-decoration: none;
