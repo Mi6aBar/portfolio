@@ -442,15 +442,21 @@ mark { background: var(--mark); color: inherit; padding: 0 2px; border-radius: 3
     gap: 6px;
   }
   .head-theme {
-    width: 30px;
-    height: 30px;
-    min-width: 30px;
-    min-height: 30px;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    max-width: 36px;
+    min-height: 36px;
+    max-height: 36px;
     padding: 0;
+    border-radius: 50%;
   }
-  .head-theme svg { width: 16px; height: 16px; }
+  .head-theme svg { width: 18px; height: 18px; flex: none; }
   .head-fav,
   button.head-fav {
+    flex: 0 1 auto;
+    min-width: 0;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -460,6 +466,7 @@ mark { background: var(--mark); color: inherit; padding: 0 2px; border-radius: 3
     font-size: .84rem;
     font-weight: 650;
     line-height: 1.25;
+    overflow: hidden;
   }
   .search {
     margin-top: 10px;
