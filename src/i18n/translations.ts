@@ -15,6 +15,7 @@ export const translations = {
         telegram: "Каналы и боты",
         apps: "Приложения",
         programs: "Программы",
+        sites: "Сайты",
         music: "Музыка",
       },
     },
@@ -51,6 +52,14 @@ export const translations = {
       title: "Программы",
       platform: "Windows",
       openGithub: "Скачать на GitHub",
+    },
+    sites: {
+      title: "Сайты",
+      open: "Открыть",
+      delta: {
+        title: "Дельта",
+        description: "Вопросы для подготовки к морским экзаменам",
+      },
     },
     music: {
       title: "Музыка",
@@ -469,6 +478,7 @@ SIRE 2.0 — это профессиональное мобильное прил
         telegram: "Channels & bots",
         apps: "Apps",
         programs: "Programs",
+        sites: "Sites",
         music: "Music",
       },
     },
@@ -505,6 +515,14 @@ SIRE 2.0 — это профессиональное мобильное прил
       title: "Programs",
       platform: "Windows",
       openGithub: "Download on GitHub",
+    },
+    sites: {
+      title: "Sites",
+      open: "Open",
+      delta: {
+        title: "Дельта",
+        description: "Questions for maritime exam preparation",
+      },
     },
     music: {
       title: "Music",

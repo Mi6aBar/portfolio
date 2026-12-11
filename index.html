@@ -30,6 +30,14 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>mishabar — портфолио</title>
+    <script>
+      (function () {
+        var path = location.pathname;
+        if (path === "/delta" || path === "/delta/") {
+          location.replace("/delta/index.html" + location.search + location.hash);
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

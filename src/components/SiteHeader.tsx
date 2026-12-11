@@ -75,6 +75,9 @@ export function SiteHeader() {
             <Link to="/#programs" className={navClass}>
               {t.header.nav.programs}
             </Link>
+            <Link to="/#sites" className={navClass}>
+              {t.header.nav.sites}
+            </Link>
             <Link to="/#music" className={navClass}>
               {t.header.nav.music}
             </Link>

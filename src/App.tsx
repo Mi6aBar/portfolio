@@ -3,6 +3,7 @@ import { Hero } from "./components/Hero";
 import { AndroidAppsSection } from "./components/AndroidAppsSection";
 import { WindowsProgramsSection } from "./components/WindowsProgramsSection";
 import { OtherSection } from "./components/OtherSection";
+import { SitesSection } from "./components/SitesSection";
 import { ScrollProgress } from "./components/ScrollProgress";
 import { TelegramSection } from "./components/TelegramSection";
 import { SiteHeader } from "./components/SiteHeader";
@@ -17,6 +18,7 @@ export function HomePage() {
       <TelegramSection />
       <AndroidAppsSection />
       <WindowsProgramsSection />
+      <SitesSection />
       <OtherSection />
     </>
   );
