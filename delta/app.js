@@ -339,6 +339,36 @@ document.addEventListener("click", event => {
 });
 applyTheme();
 
+(function bindScrollChrome() {
+  const header = document.querySelector("header");
+  const toTop = document.getElementById("to-top");
+  if (!header || !toTop) return;
+  let lastY = window.scrollY || 0;
+  let away = false;
+  function onScroll() {
+    const y = window.scrollY || document.documentElement.scrollTop || 0;
+    if (y < 8) {
+      away = false;
+      lastY = y;
+    } else {
+      const dy = y - lastY;
+      if (dy >= 8 || dy <= -8) {
+        away = dy > 0;
+        lastY = y;
+      }
+    }
+    header.classList.toggle("head-away", away);
+    const showTop = y > header.offsetHeight;
+    toTop.classList.toggle("on", showTop);
+    toTop.setAttribute("aria-hidden", showTop ? "false" : "true");
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  toTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  onScroll();
+})();
+
 function bindLightbox() {
   const box = document.getElementById("lightbox");
   const img = document.getElementById("lb-img");
