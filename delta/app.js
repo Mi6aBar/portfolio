@@ -345,6 +345,7 @@ applyTheme();
   if (!header || !toTop) return;
   let lastY = window.scrollY || 0;
   let away = false;
+  let lock = 0;
   function syncHeadHeight() {
     document.documentElement.style.setProperty("--head-h", header.offsetHeight + "px");
   }
@@ -352,29 +353,63 @@ applyTheme();
   syncHeadHeight();
   if (window.ResizeObserver) new ResizeObserver(syncHeadHeight).observe(header);
   window.addEventListener("resize", syncHeadHeight);
+  function instantScrollTo(top) {
+    const root = document.documentElement;
+    const prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    window.scrollTo(0, top);
+    root.style.scrollBehavior = prev;
+  }
+  function releaseLock() {
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        lastY = window.scrollY || 0;
+        lock = Math.max(0, lock - 1);
+      });
+    });
+  }
+  function applyAway(next, compensate) {
+    if (next === away) return;
+    const h = header.offsetHeight || 0;
+    const y = window.scrollY || 0;
+    away = next;
+    lock++;
+    header.classList.toggle("head-away", away);
+    document.body.classList.toggle("head-away", away);
+    if (compensate && h) instantScrollTo(Math.max(0, next ? y - h : y + h));
+    lastY = window.scrollY || 0;
+    releaseLock();
+  }
   function onScroll() {
     const y = window.scrollY || document.documentElement.scrollTop || 0;
-    if (y < 8) {
-      away = false;
+    if (lock) {
       lastY = y;
+      return;
+    }
+    const h = header.offsetHeight || 0;
+    if (y < 8) {
+      applyAway(false, true);
+      lastY = window.scrollY || 0;
     } else {
       const dy = y - lastY;
       if (dy >= 8 || dy <= -8) {
-        away = dy > 0;
-        lastY = y;
+        const wantHide = dy > 0;
+        if (wantHide && y - h < 8) lastY = y;
+        else {
+          applyAway(wantHide, true);
+          lastY = window.scrollY || 0;
+        }
       }
     }
-    header.classList.toggle("head-away", away);
-    document.body.classList.toggle("head-away", away);
-    const showTop = y > header.offsetHeight;
+    const showTop = (window.scrollY || 0) > h;
     toTop.classList.toggle("on", showTop);
     toTop.setAttribute("aria-hidden", showTop ? "false" : "true");
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   toTop.addEventListener("click", () => {
+    applyAway(false, true);
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
-  document.body.classList.add("head-ready");
   onScroll();
 })();
 
