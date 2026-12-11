@@ -561,7 +561,7 @@ function startDelta(id) {
     const shown = delta.questions.filter(question => String(question.part) === String(part) && (!query || questionHay(delta, question).includes(fold(query))));
     status.textContent = "Показано " + shown.length;
     list.innerHTML = shown.length
-      ? '<h2 class="group-title" style="text-transform:none;letter-spacing:0;font-size:1.05rem;color:var(--navy)">' + esc(name) + "</h2>" +
+      ? '<h2 class="group-title">' + esc(name) + "</h2>" +
         shown.map(question => cardHtml(delta, question, query, false)).join("")
       : '<div class="empty">В этом разделе ничего не найдено.</div>';
     const target = location.hash && document.getElementById(location.hash.slice(1));
