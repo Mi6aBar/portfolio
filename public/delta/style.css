@@ -17,10 +17,8 @@
 * { box-sizing: border-box; }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: var(--head-h, 0px);
   overflow-anchor: none;
 }
-html:has(body.head-away) { scroll-padding-top: 0; }
 button, a, label, summary {
   -webkit-tap-highlight-color: transparent;
 }
@@ -36,23 +34,12 @@ body {
   font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
   color: var(--ink);
   background: var(--bg);
-  padding-top: var(--head-h, 0px);
   overflow-anchor: none;
 }
-body.head-away { padding-top: 0; }
 header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 20;
   background: var(--navy);
   color: #fff;
   box-shadow: 0 2px 12px rgba(0,0,0,.18);
-  transition: transform .25s ease;
-}
-header.head-away {
-  transform: translateY(calc(-100% - 16px));
 }
 .to-top {
   position: fixed;
