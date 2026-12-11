@@ -320,6 +320,25 @@ document.addEventListener("click", event => {
 });
 applyImages();
 
+const THEME_KEY = "delta-theme";
+function applyTheme() {
+  const dark = localStorage.getItem(THEME_KEY) === "dark";
+  document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  const button = document.getElementById("head-theme");
+  if (!button) return;
+  button.setAttribute("aria-pressed", dark ? "true" : "false");
+  const label = dark ? "Светлая тема" : "Тёмная тема";
+  button.setAttribute("aria-label", label);
+  button.title = label;
+}
+document.addEventListener("click", event => {
+  if (!event.target.closest("#head-theme")) return;
+  event.preventDefault();
+  localStorage.setItem(THEME_KEY, localStorage.getItem(THEME_KEY) === "dark" ? "light" : "dark");
+  applyTheme();
+});
+applyTheme();
+
 function bindLightbox() {
   const box = document.getElementById("lightbox");
   const img = document.getElementById("lb-img");
