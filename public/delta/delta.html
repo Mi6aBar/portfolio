@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="/delta/">
 <script>if(location.pathname==="/delta")location.replace("/delta/"+location.search+location.hash);</script>
-<script>try{if(localStorage.getItem("delta-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+<script>try{if(localStorage.getItem("delta-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}if(/[?&]mode=run(?:&|$)/.test(location.search))document.documentElement.classList.add("test-run");</script>
 <title>Дельта</title>
 <link rel="stylesheet" href="style.css">
 </head>
